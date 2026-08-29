@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Second Reality for MSX, running in WebMSX">
+    <title>Second Reality MSX</title>
+    <style>
+      html,
+      body {
+        min-height: 100%;
+        margin: 0;
+        background: #111;
+        color: #eee;
+        font-family: system-ui, sans-serif;
+      }
+
+      main {
+        display: grid;
+        min-height: 100vh;
+        place-items: center;
+      }
+
+      #wmsx-screen {
+        box-shadow: 0 0 32px #000;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div id="wmsx-screen"></div>
+    </main>
+
+    <script src="wmsx.js"></script>
+    <script>
+      WMSX.MACHINE = "MSX2E";
+      WMSX.PRESETS = "OPL4,RAM512,NODISK";
+      WMSX.CARTRIDGE1_URL = "second-reality.rom";
+      WMSX.CARTRIDGE1_FORMAT = "Neo8";
+      WMSX.SCREEN_FULLSCREEN_MODE = 2;
+      WMSX.AUTO_POWER_ON_DELAY = 500;
+    </script>
+  </body>
+</html>
