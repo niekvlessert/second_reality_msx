@@ -1,0 +1,89 @@
+name: Deploy WebMSX to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out this repository
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+
+      - name: Check out pinned WebMSX release
+        uses: actions/checkout@v6
+        with:
+          repository: ppeccin/WebMSX
+          ref: 4f4009e86d3e0bb9be7dcd7f0a582b0cd411d660
+          path: .webmsx
+          persist-credentials: false
+
+      - name: Select ROM and build site
+        shell: bash
+        env:
+          CONFIGURED_ROM: ${{ vars.ROM_PATH }}
+        run: |
+          set -euo pipefail
+
+          rom_path=""
+          if [[ -n "${CONFIGURED_ROM}" && -f "${CONFIGURED_ROM}" ]]; then
+            rom_path="${CONFIGURED_ROM}"
+          elif [[ -f second_reality.rom ]]; then
+            rom_path="second_reality.rom"
+          else
+            mapfile -d '' changed_roms < <(
+              git diff-tree --root --no-commit-id --name-only -r \
+                --diff-filter=AM -z "${GITHUB_SHA}" -- '*.rom' '*.ROM'
+            )
+
+            if [[ ${#changed_roms[@]} -eq 1 ]]; then
+              rom_path="${changed_roms[0]}"
+            else
+              mapfile -d '' tracked_roms < <(git ls-files -z -- '*.rom' '*.ROM')
+              if [[ ${#tracked_roms[@]} -eq 1 ]]; then
+                rom_path="${tracked_roms[0]}"
+              fi
+            fi
+          fi
+
+          if [[ -z "${rom_path}" ]]; then
+            echo "Could not select one ROM." >&2
+            echo "Push exactly one changed ROM, add second_reality.rom, or set the ROM_PATH repository variable." >&2
+            exit 1
+          fi
+
+          mkdir -p _site
+          cp web/index.html _site/index.html
+          cp .webmsx/release/stable/6.0/embedded/wmsx.js _site/wmsx.js
+          cp "${rom_path}" _site/second-reality.rom
+          touch _site/.nojekyll
+          printf 'Publishing ROM: %s\n' "${rom_path}"
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+      - name: Deploy GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
