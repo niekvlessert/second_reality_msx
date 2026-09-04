@@ -1,0 +1,42 @@
+{
+  "format": "Second Reality bank256 resident runtime source v2",
+  "bank": 256,
+  "bank_offset": 0,
+  "ram_origin": 53248,
+  "bytes": 2094,
+  "template_sha256": "9efda63e18beadd278ee28c11346524402526adcb50cc30f59d44a3992c5ab74",
+  "runtime_note": "v0.60 bank256 resident runtime; D637..D67F is the position-independent post-Dolby ALKU/U2A shim copied to C8A9..C8F1. Mode4 launches the replacement intro. Resume C8BF sets preload stage2 directly (without retired mode4 visual dispatch), completes stages3/4, and dispatches inherited mode12 explosion.",
+  "source_owned_rom_range": {
+    "bank": 256,
+    "start": 0,
+    "end": 2094,
+    "length": 2094
+  },
+  "composed_ranges": [
+    {
+      "ram_start": 54158,
+      "length": 17,
+      "owner": "src/components/vdp_literal_stream_412_444 runtime selector patch"
+    },
+    {
+      "ram_start": 54399,
+      "length": 2,
+      "owner": "src/components/vdp_cmdstream_384_411 v021_cmd_palette_bank388"
+    },
+    {
+      "ram_start": 54404,
+      "length": 3,
+      "owner": "src/components/vdp_cmdstream_384_411 v021_cmd_palette_ptr_6A00"
+    },
+    {
+      "ram_start": 54536,
+      "length": 3,
+      "owner": "src/components/vdp_cmdstream_384_411 v021_cmd_table_ptr_6A20"
+    },
+    {
+      "ram_start": 54545,
+      "length": 2,
+      "owner": "src/components/vdp_cmdstream_384_411 v021_cmd_table_bank388"
+    }
+  ]
+}

@@ -1,0 +1,2092 @@
+{
+  "source_release": "v2.90 final-ROM/audit derived, build-time FF verified; plus compat_preG suffixes with no active owner, build-time FF verified",
+  "capacity": 369328,
+  "holes": [
+    {
+      "bank": 256,
+      "start": 2176,
+      "end": 8192,
+      "capacity": 6016,
+      "owner": "compat_preG:"
+    },
+    {
+      "bank": 686,
+      "start": 2640,
+      "end": 8192,
+      "capacity": 5552,
+      "owner": "u2e_data"
+    },
+    {
+      "bank": 952,
+      "start": 3072,
+      "end": 8192,
+      "capacity": 5120,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 694,
+      "start": 3280,
+      "end": 8192,
+      "capacity": 4912,
+      "owner": "compat_preG:"
+    },
+    {
+      "bank": 469,
+      "start": 3312,
+      "end": 8192,
+      "capacity": 4880,
+      "owner": "v250f_active_phases/phase_a_monster_collapse"
+    },
+    {
+      "bank": 393,
+      "start": 3360,
+      "end": 8192,
+      "capacity": 4832,
+      "owner": "compat_preG:"
+    },
+    {
+      "bank": 388,
+      "start": 3376,
+      "end": 8192,
+      "capacity": 4816,
+      "owner": "compat_preG:"
+    },
+    {
+      "bank": 149,
+      "start": 3584,
+      "end": 8192,
+      "capacity": 4608,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 462,
+      "start": 3664,
+      "end": 8192,
+      "capacity": 4528,
+      "owner": "compat_preG:"
+    },
+    {
+      "bank": 459,
+      "start": 3728,
+      "end": 8192,
+      "capacity": 4464,
+      "owner": "compat_preG:"
+    },
+    {
+      "bank": 214,
+      "start": 3824,
+      "end": 8192,
+      "capacity": 4368,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 26,
+      "start": 3840,
+      "end": 8192,
+      "capacity": 4352,
+      "owner": ""
+    },
+    {
+      "bank": 476,
+      "start": 3872,
+      "end": 8192,
+      "capacity": 4320,
+      "owner": "v250f_active_phases/phase_a_monster_collapse"
+    },
+    {
+      "bank": 461,
+      "start": 4032,
+      "end": 8192,
+      "capacity": 4160,
+      "owner": "compat_preG:"
+    },
+    {
+      "bank": 239,
+      "start": 4208,
+      "end": 8192,
+      "capacity": 3984,
+      "owner": "compat_preG:"
+    },
+    {
+      "bank": 42,
+      "start": 4288,
+      "end": 8192,
+      "capacity": 3904,
+      "owner": "runtime_late_sequence/bank42_transition"
+    },
+    {
+      "bank": 213,
+      "start": 4336,
+      "end": 8192,
+      "capacity": 3856,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 166,
+      "start": 4480,
+      "end": 8192,
+      "capacity": 3712,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 165,
+      "start": 4560,
+      "end": 8192,
+      "capacity": 3632,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 416,
+      "start": 4688,
+      "end": 8192,
+      "capacity": 3504,
+      "owner": "compat_preG:"
+    },
+    {
+      "bank": 177,
+      "start": 4800,
+      "end": 8192,
+      "capacity": 3392,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 421,
+      "start": 4800,
+      "end": 8192,
+      "capacity": 3392,
+      "owner": "compat_preG:"
+    },
+    {
+      "bank": 218,
+      "start": 4880,
+      "end": 8192,
+      "capacity": 3312,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 470,
+      "start": 4896,
+      "end": 8192,
+      "capacity": 3296,
+      "owner": "v250f_active_phases/phase_a_monster_collapse"
+    },
+    {
+      "bank": 200,
+      "start": 4944,
+      "end": 8192,
+      "capacity": 3248,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 215,
+      "start": 4944,
+      "end": 8192,
+      "capacity": 3248,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 198,
+      "start": 4960,
+      "end": 8192,
+      "capacity": 3232,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 164,
+      "start": 4976,
+      "end": 8192,
+      "capacity": 3216,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 423,
+      "start": 5008,
+      "end": 8192,
+      "capacity": 3184,
+      "owner": "compat_preG:"
+    },
+    {
+      "bank": 176,
+      "start": 5104,
+      "end": 8192,
+      "capacity": 3088,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 178,
+      "start": 5200,
+      "end": 8192,
+      "capacity": 2992,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 201,
+      "start": 5200,
+      "end": 8192,
+      "capacity": 2992,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 163,
+      "start": 5248,
+      "end": 8192,
+      "capacity": 2944,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 152,
+      "start": 5296,
+      "end": 8192,
+      "capacity": 2896,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 212,
+      "start": 5296,
+      "end": 8192,
+      "capacity": 2896,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 643,
+      "start": 5376,
+      "end": 8192,
+      "capacity": 2816,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 1013,
+      "start": 5472,
+      "end": 8192,
+      "capacity": 2720,
+      "owner": "u2e_data"
+    },
+    {
+      "bank": 150,
+      "start": 5520,
+      "end": 8192,
+      "capacity": 2672,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 162,
+      "start": 5584,
+      "end": 8192,
+      "capacity": 2608,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 217,
+      "start": 5600,
+      "end": 8192,
+      "capacity": 2592,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 216,
+      "start": 5616,
+      "end": 8192,
+      "capacity": 2576,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 171,
+      "start": 5648,
+      "end": 8192,
+      "capacity": 2544,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 151,
+      "start": 5680,
+      "end": 8192,
+      "capacity": 2512,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 202,
+      "start": 5680,
+      "end": 8192,
+      "capacity": 2512,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 205,
+      "start": 5680,
+      "end": 8192,
+      "capacity": 2512,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 167,
+      "start": 5728,
+      "end": 8192,
+      "capacity": 2464,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 204,
+      "start": 5840,
+      "end": 8192,
+      "capacity": 2352,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 203,
+      "start": 5888,
+      "end": 8192,
+      "capacity": 2304,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 211,
+      "start": 5888,
+      "end": 8192,
+      "capacity": 2304,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 1008,
+      "start": 5920,
+      "end": 8192,
+      "capacity": 2272,
+      "owner": "u2e_data"
+    },
+    {
+      "bank": 417,
+      "start": 5936,
+      "end": 8192,
+      "capacity": 2256,
+      "owner": "compat_preG:"
+    },
+    {
+      "bank": 161,
+      "start": 6000,
+      "end": 8192,
+      "capacity": 2192,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 175,
+      "start": 6016,
+      "end": 8192,
+      "capacity": 2176,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 208,
+      "start": 6016,
+      "end": 8192,
+      "capacity": 2176,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 437,
+      "start": 6064,
+      "end": 8192,
+      "capacity": 2128,
+      "owner": "compat_preG:"
+    },
+    {
+      "bank": 179,
+      "start": 6096,
+      "end": 8192,
+      "capacity": 2096,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 780,
+      "start": 6112,
+      "end": 8192,
+      "capacity": 2080,
+      "owner": "v250f_active_phases/phase_e_circle_palette"
+    },
+    {
+      "bank": 197,
+      "start": 6128,
+      "end": 8192,
+      "capacity": 2064,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 1011,
+      "start": 6128,
+      "end": 8192,
+      "capacity": 2064,
+      "owner": "u2e_data"
+    },
+    {
+      "bank": 8,
+      "start": 6144,
+      "end": 8192,
+      "capacity": 2048,
+      "owner": "v250f_active_phases/phase_ab_checkerboard_first_diamond"
+    },
+    {
+      "bank": 21,
+      "start": 6144,
+      "end": 8192,
+      "capacity": 2048,
+      "owner": "compat_preG:v1.3 tunnel ZX0 (historical only)"
+    },
+    {
+      "bank": 339,
+      "start": 6144,
+      "end": 8192,
+      "capacity": 2048,
+      "owner": "compat_preG:"
+    },
+    {
+      "bank": 513,
+      "start": 6144,
+      "end": 8192,
+      "capacity": 2048,
+      "owner": "v250f_active_phases/phase_c_red_glenz"
+    },
+    {
+      "bank": 635,
+      "start": 6144,
+      "end": 8192,
+      "capacity": 2048,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 782,
+      "start": 6144,
+      "end": 8192,
+      "capacity": 2048,
+      "owner": "v250f_active_phases/phase_f_koea_interference"
+    },
+    {
+      "bank": 857,
+      "start": 6144,
+      "end": 8192,
+      "capacity": 2048,
+      "owner": "v250f_active_phases/phase_h_techno_doit1"
+    },
+    {
+      "bank": 209,
+      "start": 6224,
+      "end": 8192,
+      "capacity": 1968,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 157,
+      "start": 6272,
+      "end": 8192,
+      "capacity": 1920,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 1016,
+      "start": 6272,
+      "end": 8192,
+      "capacity": 1920,
+      "owner": "u2e_data"
+    },
+    {
+      "bank": 362,
+      "start": 6304,
+      "end": 8192,
+      "capacity": 1888,
+      "owner": "music1_st3"
+    },
+    {
+      "bank": 434,
+      "start": 6304,
+      "end": 8192,
+      "capacity": 1888,
+      "owner": "compat_preG:"
+    },
+    {
+      "bank": 581,
+      "start": 6304,
+      "end": 8192,
+      "capacity": 1888,
+      "owner": "v250f_active_phases/phase_c_red_glenz"
+    },
+    {
+      "bank": 206,
+      "start": 6336,
+      "end": 8192,
+      "capacity": 1856,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 438,
+      "start": 6368,
+      "end": 8192,
+      "capacity": 1824,
+      "owner": "compat_preG:"
+    },
+    {
+      "bank": 255,
+      "start": 6416,
+      "end": 8192,
+      "capacity": 1776,
+      "owner": "compat_preG:"
+    },
+    {
+      "bank": 440,
+      "start": 6416,
+      "end": 8192,
+      "capacity": 1776,
+      "owner": "compat_preG:"
+    },
+    {
+      "bank": 439,
+      "start": 6432,
+      "end": 8192,
+      "capacity": 1760,
+      "owner": "compat_preG:"
+    },
+    {
+      "bank": 465,
+      "start": 6432,
+      "end": 8192,
+      "capacity": 1760,
+      "owner": "compat_preG:"
+    },
+    {
+      "bank": 1014,
+      "start": 6432,
+      "end": 8192,
+      "capacity": 1760,
+      "owner": "u2e_data"
+    },
+    {
+      "bank": 1015,
+      "start": 6480,
+      "end": 8192,
+      "capacity": 1712,
+      "owner": "u2e_data"
+    },
+    {
+      "bank": 696,
+      "start": 6528,
+      "end": 8192,
+      "capacity": 1664,
+      "owner": "compat_preG:"
+    },
+    {
+      "bank": 1009,
+      "start": 6560,
+      "end": 8192,
+      "capacity": 1632,
+      "owner": "u2e_data"
+    },
+    {
+      "bank": 435,
+      "start": 6576,
+      "end": 8192,
+      "capacity": 1616,
+      "owner": "compat_preG:"
+    },
+    {
+      "bank": 210,
+      "start": 6592,
+      "end": 8192,
+      "capacity": 1600,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 441,
+      "start": 6608,
+      "end": 8192,
+      "capacity": 1584,
+      "owner": "compat_preG:"
+    },
+    {
+      "bank": 659,
+      "start": 6624,
+      "end": 8192,
+      "capacity": 1568,
+      "owner": "u2e_data"
+    },
+    {
+      "bank": 174,
+      "start": 6672,
+      "end": 8192,
+      "capacity": 1520,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 196,
+      "start": 6672,
+      "end": 8192,
+      "capacity": 1520,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 170,
+      "start": 6736,
+      "end": 8192,
+      "capacity": 1456,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 168,
+      "start": 6752,
+      "end": 8192,
+      "capacity": 1440,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 160,
+      "start": 6928,
+      "end": 8192,
+      "capacity": 1264,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 432,
+      "start": 6928,
+      "end": 8192,
+      "capacity": 1264,
+      "owner": "compat_preG:"
+    },
+    {
+      "bank": 384,
+      "start": 6992,
+      "end": 8192,
+      "capacity": 1200,
+      "owner": "compat_preG:"
+    },
+    {
+      "bank": 735,
+      "start": 6992,
+      "end": 8192,
+      "capacity": 1200,
+      "owner": "v250f_active_phases/phase_d_hard_tunnel"
+    },
+    {
+      "bank": 173,
+      "start": 7008,
+      "end": 8192,
+      "capacity": 1184,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 159,
+      "start": 7024,
+      "end": 8192,
+      "capacity": 1168,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 207,
+      "start": 7024,
+      "end": 8192,
+      "capacity": 1168,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 418,
+      "start": 7024,
+      "end": 8192,
+      "capacity": 1168,
+      "owner": "compat_preG:"
+    },
+    {
+      "bank": 442,
+      "start": 7024,
+      "end": 8192,
+      "capacity": 1168,
+      "owner": "compat_preG:"
+    },
+    {
+      "bank": 1010,
+      "start": 7072,
+      "end": 8192,
+      "capacity": 1120,
+      "owner": "u2e_data"
+    },
+    {
+      "bank": 443,
+      "start": 7120,
+      "end": 8192,
+      "capacity": 1072,
+      "owner": "compat_preG:"
+    },
+    {
+      "bank": 471,
+      "start": 7136,
+      "end": 8192,
+      "capacity": 1056,
+      "owner": "v250f_active_phases/phase_a_monster_collapse"
+    },
+    {
+      "bank": 413,
+      "start": 7152,
+      "end": 8192,
+      "capacity": 1040,
+      "owner": "compat_preG:"
+    },
+    {
+      "bank": 415,
+      "start": 7184,
+      "end": 8192,
+      "capacity": 1008,
+      "owner": "compat_preG:"
+    },
+    {
+      "bank": 172,
+      "start": 7264,
+      "end": 8192,
+      "capacity": 928,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 389,
+      "start": 7280,
+      "end": 8192,
+      "capacity": 912,
+      "owner": "compat_preG:"
+    },
+    {
+      "bank": 477,
+      "start": 7280,
+      "end": 8192,
+      "capacity": 912,
+      "owner": "v250f_active_phases/phase_a_monster_collapse"
+    },
+    {
+      "bank": 1017,
+      "start": 7360,
+      "end": 8192,
+      "capacity": 832,
+      "owner": "u2e_data"
+    },
+    {
+      "bank": 444,
+      "start": 7376,
+      "end": 8192,
+      "capacity": 816,
+      "owner": "compat_preG:"
+    },
+    {
+      "bank": 252,
+      "start": 7472,
+      "end": 8192,
+      "capacity": 720,
+      "owner": "compat_preG:"
+    },
+    {
+      "bank": 730,
+      "start": 7472,
+      "end": 8192,
+      "capacity": 720,
+      "owner": "v250f_active_phases/phase_d_hard_tunnel"
+    },
+    {
+      "bank": 153,
+      "start": 7488,
+      "end": 8192,
+      "capacity": 704,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 169,
+      "start": 7536,
+      "end": 8192,
+      "capacity": 656,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 538,
+      "start": 7536,
+      "end": 8192,
+      "capacity": 656,
+      "owner": "v250f_active_phases/phase_c_red_glenz"
+    },
+    {
+      "bank": 705,
+      "start": 7536,
+      "end": 8192,
+      "capacity": 656,
+      "owner": "v250f_active_phases/phase_d_hard_tunnel"
+    },
+    {
+      "bank": 706,
+      "start": 7552,
+      "end": 8192,
+      "capacity": 640,
+      "owner": "v250f_active_phases/phase_d_hard_tunnel"
+    },
+    {
+      "bank": 713,
+      "start": 7552,
+      "end": 8192,
+      "capacity": 640,
+      "owner": "v250f_active_phases/phase_d_hard_tunnel"
+    },
+    {
+      "bank": 731,
+      "start": 7568,
+      "end": 8192,
+      "capacity": 624,
+      "owner": "v250f_active_phases/phase_d_hard_tunnel"
+    },
+    {
+      "bank": 1004,
+      "start": 7568,
+      "end": 8192,
+      "capacity": 624,
+      "owner": "deviltail"
+    },
+    {
+      "bank": 509,
+      "start": 7584,
+      "end": 8192,
+      "capacity": 608,
+      "owner": "cube_screen2_delta/semantic_frame_stream"
+    },
+    {
+      "bank": 548,
+      "start": 7584,
+      "end": 8192,
+      "capacity": 608,
+      "owner": "v250f_active_phases/phase_c_red_glenz"
+    },
+    {
+      "bank": 707,
+      "start": 7584,
+      "end": 8192,
+      "capacity": 608,
+      "owner": "v250f_active_phases/phase_d_hard_tunnel"
+    },
+    {
+      "bank": 710,
+      "start": 7584,
+      "end": 8192,
+      "capacity": 608,
+      "owner": "v250f_active_phases/phase_d_hard_tunnel"
+    },
+    {
+      "bank": 520,
+      "start": 7600,
+      "end": 8192,
+      "capacity": 592,
+      "owner": "v250f_active_phases/phase_c_red_glenz"
+    },
+    {
+      "bank": 711,
+      "start": 7600,
+      "end": 8192,
+      "capacity": 592,
+      "owner": "v250f_active_phases/phase_d_hard_tunnel"
+    },
+    {
+      "bank": 495,
+      "start": 7616,
+      "end": 8192,
+      "capacity": 576,
+      "owner": "cube_screen2_delta/semantic_frame_stream"
+    },
+    {
+      "bank": 728,
+      "start": 7616,
+      "end": 8192,
+      "capacity": 576,
+      "owner": "v250f_active_phases/phase_d_hard_tunnel"
+    },
+    {
+      "bank": 985,
+      "start": 7616,
+      "end": 8192,
+      "capacity": 576,
+      "owner": "deviltail"
+    },
+    {
+      "bank": 494,
+      "start": 7632,
+      "end": 8192,
+      "capacity": 560,
+      "owner": "cube_screen2_delta/semantic_frame_stream"
+    },
+    {
+      "bank": 555,
+      "start": 7632,
+      "end": 8192,
+      "capacity": 560,
+      "owner": "v250f_active_phases/phase_c_red_glenz"
+    },
+    {
+      "bank": 720,
+      "start": 7632,
+      "end": 8192,
+      "capacity": 560,
+      "owner": "v250f_active_phases/phase_d_hard_tunnel"
+    },
+    {
+      "bank": 734,
+      "start": 7632,
+      "end": 8192,
+      "capacity": 560,
+      "owner": "v250f_active_phases/phase_d_hard_tunnel"
+    },
+    {
+      "bank": 504,
+      "start": 7648,
+      "end": 8192,
+      "capacity": 544,
+      "owner": "cube_screen2_delta/semantic_frame_stream"
+    },
+    {
+      "bank": 715,
+      "start": 7648,
+      "end": 8192,
+      "capacity": 544,
+      "owner": "v250f_active_phases/phase_d_hard_tunnel"
+    },
+    {
+      "bank": 959,
+      "start": 7648,
+      "end": 8192,
+      "capacity": 544,
+      "owner": "deviltail"
+    },
+    {
+      "bank": 528,
+      "start": 7664,
+      "end": 8192,
+      "capacity": 528,
+      "owner": "v250f_active_phases/phase_c_red_glenz"
+    },
+    {
+      "bank": 576,
+      "start": 7664,
+      "end": 8192,
+      "capacity": 528,
+      "owner": "v250f_active_phases/phase_c_red_glenz"
+    },
+    {
+      "bank": 726,
+      "start": 7664,
+      "end": 8192,
+      "capacity": 528,
+      "owner": "v250f_active_phases/phase_d_hard_tunnel"
+    },
+    {
+      "bank": 732,
+      "start": 7664,
+      "end": 8192,
+      "capacity": 528,
+      "owner": "v250f_active_phases/phase_d_hard_tunnel"
+    },
+    {
+      "bank": 7,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_ab_checkerboard_first_diamond"
+    },
+    {
+      "bank": 22,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": ""
+    },
+    {
+      "bank": 23,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": ""
+    },
+    {
+      "bank": 24,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": ""
+    },
+    {
+      "bank": 25,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": ""
+    },
+    {
+      "bank": 158,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "mode6_delta"
+    },
+    {
+      "bank": 512,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_c_red_glenz"
+    },
+    {
+      "bank": 514,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_c_red_glenz"
+    },
+    {
+      "bank": 560,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_c_red_glenz"
+    },
+    {
+      "bank": 561,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_c_red_glenz"
+    },
+    {
+      "bank": 582,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 583,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 584,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 585,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 586,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 587,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 588,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 589,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 590,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 591,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 592,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 593,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 594,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 595,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 596,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 597,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 598,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 599,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 600,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 601,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 602,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 603,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 604,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 605,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 606,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 607,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 608,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 609,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 610,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 611,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 612,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 613,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 614,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 615,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 616,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 617,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 618,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 619,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 620,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 621,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 622,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 623,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 624,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 625,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 626,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 627,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 628,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 629,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 630,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 631,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 632,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 633,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 634,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 636,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 637,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 638,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 639,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 640,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 641,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 642,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_j_doit3_troll"
+    },
+    {
+      "bank": 858,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_h_techno_doit1"
+    },
+    {
+      "bank": 859,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_h_techno_doit1"
+    },
+    {
+      "bank": 860,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_h_techno_doit1"
+    },
+    {
+      "bank": 861,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_h_techno_doit1"
+    },
+    {
+      "bank": 862,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_h_techno_doit1"
+    },
+    {
+      "bank": 863,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_h_techno_doit1"
+    },
+    {
+      "bank": 864,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_h_techno_doit1"
+    },
+    {
+      "bank": 865,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_h_techno_doit1"
+    },
+    {
+      "bank": 866,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_h_techno_doit1"
+    },
+    {
+      "bank": 867,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_h_techno_doit1"
+    },
+    {
+      "bank": 868,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_h_techno_doit1"
+    },
+    {
+      "bank": 869,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_h_techno_doit1"
+    },
+    {
+      "bank": 870,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_h_techno_doit1"
+    },
+    {
+      "bank": 871,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_h_techno_doit1"
+    },
+    {
+      "bank": 872,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_h_techno_doit1"
+    },
+    {
+      "bank": 873,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_h_techno_doit1"
+    },
+    {
+      "bank": 874,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_h_techno_doit1"
+    },
+    {
+      "bank": 875,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_h_techno_doit1"
+    },
+    {
+      "bank": 876,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_h_techno_doit1"
+    },
+    {
+      "bank": 877,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_h_techno_doit1"
+    },
+    {
+      "bank": 878,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_h_techno_doit1"
+    },
+    {
+      "bank": 879,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_h_techno_doit1"
+    },
+    {
+      "bank": 880,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_h_techno_doit1"
+    },
+    {
+      "bank": 881,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_h_techno_doit1"
+    },
+    {
+      "bank": 882,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_h_techno_doit1"
+    },
+    {
+      "bank": 883,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_h_techno_doit1"
+    },
+    {
+      "bank": 884,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_h_techno_doit1"
+    },
+    {
+      "bank": 885,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_h_techno_doit1"
+    },
+    {
+      "bank": 886,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_h_techno_doit1"
+    },
+    {
+      "bank": 887,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_h_techno_doit1"
+    },
+    {
+      "bank": 888,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_h_techno_doit1"
+    },
+    {
+      "bank": 890,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 891,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 892,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 893,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 894,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 895,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 896,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 897,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 898,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 899,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 900,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 901,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 902,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 903,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 904,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 905,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 906,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 907,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 908,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 909,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 910,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 911,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 912,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 913,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 914,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 915,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 916,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 917,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 918,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 919,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 920,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 921,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 922,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 923,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 924,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 925,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 926,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 927,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 928,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 929,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 930,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 931,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 932,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 933,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 934,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 935,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 936,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 937,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 938,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 939,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 940,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 941,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 942,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 943,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 944,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 945,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 946,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    },
+    {
+      "bank": 947,
+      "start": 7680,
+      "end": 8192,
+      "capacity": 512,
+      "owner": "v250f_active_phases/phase_i_techno_doit2"
+    }
+  ]
+}

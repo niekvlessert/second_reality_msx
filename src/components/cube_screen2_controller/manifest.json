@@ -1,0 +1,35 @@
+{
+  "format": "Second Reality cube GRAPHIC2 static/controller source v1",
+  "pattern_bank": 44,
+  "color_controller_bank": 45,
+  "patterns_bytes": 6144,
+  "colors_bytes": 6144,
+  "patterns_sha256": "27376d0f45640ee393d4a2930cb85cf0bbe4cf227b029aa93387d5a6f9835535",
+  "colors_sha256": "7e946e8547894408aeeaffc136f58a7540de850c08277c417fce427cfb0e98a4",
+  "controller": {
+    "bank": 45,
+    "bank_offset": 6144,
+    "rom_origin": 30720,
+    "bytes": 221,
+    "source": "controller_7800.asm"
+  },
+  "resident": {
+    "storage_origin": 30941,
+    "ram_origin": 51442,
+    "bytes": 329,
+    "source": "resident_c8f2.asm"
+  },
+  "palettes": {
+    "bank_offset": 6694,
+    "records": 2,
+    "record_bytes": 32,
+    "source": "palettes.json"
+  },
+  "existing_cube_bank_table": {
+    "bank": 45,
+    "bank_offset": 8064,
+    "bytes": 49,
+    "owner": "cube_screen2_delta/controller_bank_table"
+  },
+  "note": "Static dictionaries are logical SCREEN2 pattern/color assets; exact historical dictionary generator revision is not claimed recovered."
+}

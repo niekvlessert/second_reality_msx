@@ -1,0 +1,12 @@
+{
+  "format": "Second Reality legacy MUSIC0 logical MoonSound RAM preload",
+  "rom_migration_source": "accepted v0.23 only; not read by normal build",
+  "logical_ram_bytes": 119914,
+  "wave_header_bytes": 1536,
+  "sample_body_bytes": 118378,
+  "wave_header_sha256": "db874f9f7712ad1d56848f44377664c5eb4d06b5870f5fb52975d021e72dbbe4",
+  "sample_body_sha256": "5dce082643e96914ab2f5ad44c07940508dad6e7104daf1671fb152eb100c30a",
+  "combined_sha256": "aaa3281052321c18d305eb95dd021779a120eb1eb641df4e04ec13dbb4295e84",
+  "historical_compiler_status": "exact old S3M sample-layout compiler not recovered; asset is preserved at logical MoonSound-RAM level, not as ROM-bank cache",
+  "build_rom_offset": 2105344
+}

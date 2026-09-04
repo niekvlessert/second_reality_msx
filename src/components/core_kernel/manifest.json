@@ -1,0 +1,86 @@
+{
+  "format": "Second Reality fixed kernel source v1",
+  "target": "v2.70 MSX2/V9938: retired cold-start checkerboard loader; remaining fixed-kernel route preserved",
+  "bank": 0,
+  "origin": 16384,
+  "bank_size": 8192,
+  "expected_bank_sha256": "5f8ea250eb6fa223ab1be3333455205fc4332eb886c70c83aa34f39a92bb0242",
+  "source": "kernel.asm",
+  "ownership": "complete_bank0",
+  "build_input_is_rom_free": true,
+  "semantic_regions": [
+    {
+      "start": 16384,
+      "end_exclusive": 16400,
+      "kind": "MSX ROM header"
+    },
+    {
+      "start": 16400,
+      "end_exclusive": 16672,
+      "kind": "startup and fixed-kernel code"
+    },
+    {
+      "start": 16672,
+      "end_exclusive": 16784,
+      "kind": "startup palette + 40 timing thresholds"
+    },
+    {
+      "start": 16784,
+      "end_exclusive": 18249,
+      "kind": "fixed-kernel code"
+    },
+    {
+      "start": 18249,
+      "end_exclusive": 19523,
+      "kind": "5 scene descriptors + 382 bank:pointer records"
+    },
+    {
+      "start": 19523,
+      "end_exclusive": 21076,
+      "kind": "fixed-kernel code with palette/lookup/padding subregions"
+    },
+    {
+      "start": 21076,
+      "end_exclusive": 21597,
+      "kind": "palettes, mapper preload lists, pointer tables, mapped-address tables"
+    },
+    {
+      "start": 21597,
+      "end_exclusive": 22565,
+      "kind": "fixed-kernel VDP/runtime code"
+    },
+    {
+      "start": 22565,
+      "end_exclusive": 23237,
+      "kind": "3 palettes + 128 and 64 bank:pointer record tables"
+    },
+    {
+      "start": 23237,
+      "end_exclusive": 23842,
+      "kind": "fixed-kernel scene dispatcher/runtime code"
+    },
+    {
+      "start": 23842,
+      "end_exclusive": 23874,
+      "kind": "16 scene duration thresholds"
+    },
+    {
+      "start": 23874,
+      "end_exclusive": 24573,
+      "kind": "fixed-kernel dispatch/runtime code"
+    },
+    {
+      "start": 24573,
+      "end_exclusive": 24576,
+      "kind": "terminal FF padding"
+    }
+  ],
+  "notes": [
+    "Function labels are reconstructed labels where historical MSX symbol names were not available.",
+    "The final v2.52ZS bank0 patch state is integrated into this source; build-time bank0 patch overlays are intentionally disabled.",
+    "Overlapping historical entrypoints at $4403 and $4427 are documented in kernel.asm while retaining the primary instruction encoding byte-exact.",
+    "v0.49 stores ROM_NEO8 at ROM offset $0010 and compacts the startup into $4018-$403B using historical padding; $4046 and all subsequent kernel addresses remain unchanged.",
+    "v0.51: sub_4e40 returns with R#15=0 so 3.58 MHz MSX2 startup cannot enter a VDP IRQ storm during the following RAM LDIR.",
+    "v0.56: mode6 keeps the v0.55 display/VRAM path byte-exact; the bank42 RAM handoff masks the invalid seed interval with a temporary black palette and restores the inherited mode6 palette after l4f53 returns."
+  ]
+}

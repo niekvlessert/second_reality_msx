@@ -1,0 +1,291 @@
+{
+  "format": "Second Reality frozen SCREEN 5/plasma assets v1",
+  "status": "canonical build input, not generated output",
+  "files": [
+    {
+      "file": "bank_148.bin",
+      "bytes": 8192,
+      "sha256": "9504e563a27c9c8dbb898a8dd1c25d5c73403e0c2595f4944d90c45c269d1a0e"
+    },
+    {
+      "file": "bank_149.bin",
+      "bytes": 8192,
+      "sha256": "18e2c36a238e88082f7bb93055eb9a99e2e1eebf14c3b30decfdecfadaab11e1"
+    },
+    {
+      "file": "bank_150.bin",
+      "bytes": 8192,
+      "sha256": "d13946d343bf8242b60651ad55233c07711d0a14f596488575e32b27e813ea1e"
+    },
+    {
+      "file": "bank_151.bin",
+      "bytes": 8192,
+      "sha256": "69fe551cb505e85738e3483319b807c48134b4121083bbeefe1e916bb3dac206"
+    },
+    {
+      "file": "bank_152.bin",
+      "bytes": 8192,
+      "sha256": "34284ae98c30264a0d122c6555141819937eb9ad16493b91c5efaf35f04b9e46"
+    },
+    {
+      "file": "bank_153.bin",
+      "bytes": 8192,
+      "sha256": "0fead5ef66e0112ed7d89c810badfe36a366147f7290880997d865d84a460d84"
+    },
+    {
+      "file": "bank_154.bin",
+      "bytes": 8192,
+      "sha256": "3ed8d667000d8625be583d56ca6b0370b11bd369390215c6cd9eca65911d5fc1"
+    },
+    {
+      "file": "bank_155.bin",
+      "bytes": 8192,
+      "sha256": "70b8a7a1bc670c1d856c7bc876e8125130dd9ffe3ac624fa9a9f2426457aebec"
+    },
+    {
+      "file": "bank_156.bin",
+      "bytes": 8192,
+      "sha256": "7f040cbd096771747e30a82de6ce4c8ee009934bbe5adaaae3c1c350c04370c1"
+    },
+    {
+      "file": "bank_157.bin",
+      "bytes": 8192,
+      "sha256": "2415915ab8268b5cde9b41e39b862f4c3ffa6821d3ea35b5f80a707d616c7690"
+    },
+    {
+      "file": "bank_158.bin",
+      "bytes": 8192,
+      "sha256": "30c7825d28997a7a18912de4b4dfae2b27fb75fdfdc5c390f124b852b218119a"
+    },
+    {
+      "file": "bank_159.bin",
+      "bytes": 8192,
+      "sha256": "3ed8d667000d8625be583d56ca6b0370b11bd369390215c6cd9eca65911d5fc1"
+    },
+    {
+      "file": "bank_160.bin",
+      "bytes": 8192,
+      "sha256": "23beb0224845064fa7b953d8f1754b445c3ce7d2fd2bb1892080943d48dde06c"
+    },
+    {
+      "file": "bank_161.bin",
+      "bytes": 8192,
+      "sha256": "1ff94a7342af651f55d1356b4e27113a75e70247896b761cd08446a558652709"
+    },
+    {
+      "file": "bank_162.bin",
+      "bytes": 8192,
+      "sha256": "af3b4f66991827b945b065686e2715693fe2769249e43a579e66a5888f8f79a4"
+    },
+    {
+      "file": "bank_163.bin",
+      "bytes": 8192,
+      "sha256": "26f6effd10a3fe001337f7e55a37a96e73aa5ff28e4581b43ba8d7124fe5ab74"
+    },
+    {
+      "file": "bank_164.bin",
+      "bytes": 8192,
+      "sha256": "41031c3de1ed78f4153c278bdb3dd0d04fea3b93a32bf73d29f4e18940407b62"
+    },
+    {
+      "file": "bank_165.bin",
+      "bytes": 8192,
+      "sha256": "1eaf664e83d3edd4925aa490d69f592e60117efbda907f61166bdd502f7264fd"
+    },
+    {
+      "file": "bank_166.bin",
+      "bytes": 8192,
+      "sha256": "b2c0d7bafdb5c9234484283c4f8670afb5578a5c00e0f94a7f0d478a8ab3a16d"
+    },
+    {
+      "file": "bank_167.bin",
+      "bytes": 8192,
+      "sha256": "259ec126a3841650d364a4ade3970195ff4d3c51ee490ddbfe1e02cee846bc1c"
+    },
+    {
+      "file": "bank_168.bin",
+      "bytes": 8192,
+      "sha256": "f6e7cd873d43271bae55724ab9b390c73bd8c5daecab18b2ac886e85deeb1b5c"
+    },
+    {
+      "file": "bank_169.bin",
+      "bytes": 8192,
+      "sha256": "17ece209e624ab81c50ff20a52fe6450da3aac07558f24da89c36422fcac4618"
+    },
+    {
+      "file": "bank_170.bin",
+      "bytes": 8192,
+      "sha256": "3ed8d667000d8625be583d56ca6b0370b11bd369390215c6cd9eca65911d5fc1"
+    },
+    {
+      "file": "bank_171.bin",
+      "bytes": 8192,
+      "sha256": "da2a74a341b172aa63a14707878796d7b83f3e2fd2c79ecc812321547de905ac"
+    },
+    {
+      "file": "bank_172.bin",
+      "bytes": 8192,
+      "sha256": "80edc89431951cc7dcc3bea6371a979f976beec47ff71e9a147899183c6ea6d4"
+    },
+    {
+      "file": "bank_173.bin",
+      "bytes": 8192,
+      "sha256": "3ed8d667000d8625be583d56ca6b0370b11bd369390215c6cd9eca65911d5fc1"
+    },
+    {
+      "file": "bank_174.bin",
+      "bytes": 8192,
+      "sha256": "a71b077defc2d168830e9fbd2b6fd2a0195bb280439098ff084251a362ae3bb5"
+    },
+    {
+      "file": "bank_175.bin",
+      "bytes": 8192,
+      "sha256": "fbf79d3e0967ef903788845a979069c4c7c0abc024697c280bf4e3a43a9d3588"
+    },
+    {
+      "file": "bank_176.bin",
+      "bytes": 8192,
+      "sha256": "e815591d35c7b14f4e089989feba1c3a3bceedae5bc95633e782b3cf6b761163"
+    },
+    {
+      "file": "bank_177.bin",
+      "bytes": 8192,
+      "sha256": "11b57879b745840a80fe30ef8d874ef83f542f6bdb965730344557568f3f9541"
+    },
+    {
+      "file": "bank_178.bin",
+      "bytes": 8192,
+      "sha256": "f9f388290bd75e395c41511504e57390c04a9d515638226652365f3086547170"
+    },
+    {
+      "file": "bank_179.bin",
+      "bytes": 8192,
+      "sha256": "21e73bdb968619c4d78486f3bef0f011bee35bd018991079beb84db6767b075c"
+    },
+    {
+      "file": "bank_196.bin",
+      "bytes": 8192,
+      "sha256": "beec9c2ccc05b9da108847be631604be59301425feadcfa4173902d33344d521"
+    },
+    {
+      "file": "bank_197.bin",
+      "bytes": 8192,
+      "sha256": "a8ac094153f109fc93f19971c0c35e539a4b63b14b7dd968e9fc8771c1cb3f6f"
+    },
+    {
+      "file": "bank_198.bin",
+      "bytes": 8192,
+      "sha256": "18529f044c2c6b362e4073be392f562fea5a5b923234faff5ba306ebfc614499"
+    },
+    {
+      "file": "bank_199.bin",
+      "bytes": 8192,
+      "sha256": "6d8110acfde66e9bc9c2c13c94c9e81f53e75ee736d61f4598cd34c33312534a"
+    },
+    {
+      "file": "bank_200.bin",
+      "bytes": 8192,
+      "sha256": "2f845c81d55aa6161d6fdeb6319ba627c00aa6d9055f293d4be41fbec00680cf"
+    },
+    {
+      "file": "bank_201.bin",
+      "bytes": 8192,
+      "sha256": "47ca1391491617d2bc8c53617da9205b2435f3f4baf949ee916f376b6ce8b1c6"
+    },
+    {
+      "file": "bank_202.bin",
+      "bytes": 8192,
+      "sha256": "a3ead5694166bdeaeb281071b81d2680bb2e4d94ce2486b88a8a34a5e37cc5f1"
+    },
+    {
+      "file": "bank_203.bin",
+      "bytes": 8192,
+      "sha256": "e82b082eca7acb074e823a914432343069d827fff3b0f5bb5d24119727a6f939"
+    },
+    {
+      "file": "bank_204.bin",
+      "bytes": 8192,
+      "sha256": "5dbe1b55f5522a7e43d000c06a9fdc89befb3d57bfa093e64a31ef138e2f7420"
+    },
+    {
+      "file": "bank_205.bin",
+      "bytes": 8192,
+      "sha256": "e9d5a9ae2f035f7fa22a7d29b3995ae1b7ccbd86d01fdf934720f9cd33e32692"
+    },
+    {
+      "file": "bank_206.bin",
+      "bytes": 8192,
+      "sha256": "e889547ac2965266114b84ec2e6102f2018009a5060abc9d7a64b0a458aad519"
+    },
+    {
+      "file": "bank_207.bin",
+      "bytes": 8192,
+      "sha256": "beb6ad054a69468f126efb89af56904095353b0fa503d8655e6d0367038a9ab2"
+    },
+    {
+      "file": "bank_208.bin",
+      "bytes": 8192,
+      "sha256": "9a731e4405f6287afb936675f2bfda7133a379c77ca854b5ebb3df97664a6f18"
+    },
+    {
+      "file": "bank_209.bin",
+      "bytes": 8192,
+      "sha256": "1690495de240c4a3da04ac05aab833e7dc311854e23ab568f167fa5549c664f1"
+    },
+    {
+      "file": "bank_210.bin",
+      "bytes": 8192,
+      "sha256": "80b96b3fbf72c5f9bec60c9faccfa2b6449ca7be9028c65ac98f90e70b4c1446"
+    },
+    {
+      "file": "bank_211.bin",
+      "bytes": 8192,
+      "sha256": "a8801096e511eccbbac7012d35663c4c54b6c7fa31af0d4b4841c95aac3d0d14"
+    },
+    {
+      "file": "bank_212.bin",
+      "bytes": 8192,
+      "sha256": "3837066c0a5a1f1b4e085f13c3161ff7612d7b7efde1b4305ec99191970e3d3a"
+    },
+    {
+      "file": "bank_213.bin",
+      "bytes": 8192,
+      "sha256": "1721b9a601dcf7731415cbeed8c5e4eb6a0a7de3fef8e1a63817069e05011744"
+    },
+    {
+      "file": "bank_214.bin",
+      "bytes": 8192,
+      "sha256": "acb6b08df501371f682cadec12acb0e76f83fe9475ef0dba3b158b82cdabf4a7"
+    },
+    {
+      "file": "bank_215.bin",
+      "bytes": 8192,
+      "sha256": "d745bfc193da87bce49fd025f64cd97bc3ca35a75cbe702b938919ef6b341ac3"
+    },
+    {
+      "file": "bank_216.bin",
+      "bytes": 8192,
+      "sha256": "1408803a6f244d98397b9380e380a110d6de9c1f5dbf40e190d537654fa06970"
+    },
+    {
+      "file": "bank_217.bin",
+      "bytes": 8192,
+      "sha256": "bfae02aaf672f1b7e127173c22342f46ab51f27335e80dfde680bd3c6e5c6974"
+    },
+    {
+      "file": "bank_218.bin",
+      "bytes": 8192,
+      "sha256": "48168134e8eba90702b446791c1c6f5e02a3077d7079c1dba2a7197d9b65328e"
+    },
+    {
+      "file": "base_32k.bin",
+      "bytes": 32768,
+      "sha256": "fadd5b87a2a14b9e3df275a030f12a2c9208288b381ad2e0e4bf7608a47964df"
+    },
+    {
+      "file": "plasma_physical_64k.bin",
+      "bytes": 65536,
+      "sha256": "161b83fc735ac48aaa064f5e4062f71575fcb1e4477259ef22790be1f2c28d77"
+    }
+  ]
+}

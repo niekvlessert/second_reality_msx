@@ -1,0 +1,13 @@
+/build/
+/dist/
+/.buildcache/
+**/generated/
+**/__pycache__/
+*.py[cod]
+*.log
+*.exit
+*.done
+.DS_Store
+venv/
+.venv/
+*.rom

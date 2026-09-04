@@ -1,0 +1,217 @@
+{
+  "format": "Phase A semantic SCREEN5 delta records v2",
+  "asset": "collapse_frames.pha1",
+  "version": 2,
+  "logical_frame_count": 10,
+  "physical_bank_count": 12,
+  "record_format": "destination_u16_le,length_u8,literal[length]",
+  "literal_max": 96,
+  "packing": {
+    "first_bank": 466,
+    "bank_size": 8192,
+    "rule": "greedy complete records; if another record remains reserve 5-byte 00 00 00 FE next_bank_low continuation footer; final bank ends with 00 00 00; FF pad remainder",
+    "mapper_high_selector": 1
+  },
+  "frame_start_banks": [
+    466,
+    467,
+    468,
+    469,
+    470,
+    471,
+    472,
+    473,
+    475,
+    477
+  ],
+  "frame_start_bank_lows": [
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    219,
+    221
+  ],
+  "bank_stats": [
+    {
+      "bank": 466,
+      "records": 0,
+      "semantic_end": 3,
+      "continuation_low": null
+    },
+    {
+      "bank": 467,
+      "records": 5,
+      "semantic_end": 402,
+      "continuation_low": null
+    },
+    {
+      "bank": 468,
+      "records": 20,
+      "semantic_end": 1855,
+      "continuation_low": null
+    },
+    {
+      "bank": 469,
+      "records": 34,
+      "semantic_end": 3305,
+      "continuation_low": null
+    },
+    {
+      "bank": 470,
+      "records": 50,
+      "semantic_end": 4889,
+      "continuation_low": null
+    },
+    {
+      "bank": 471,
+      "records": 73,
+      "semantic_end": 7134,
+      "continuation_low": null
+    },
+    {
+      "bank": 472,
+      "records": 83,
+      "semantic_end": 8188,
+      "continuation_low": null
+    },
+    {
+      "bank": 473,
+      "records": 83,
+      "semantic_end": 8190,
+      "continuation_low": 218
+    },
+    {
+      "bank": 474,
+      "records": 18,
+      "semantic_end": 1721,
+      "continuation_low": null
+    },
+    {
+      "bank": 475,
+      "records": 83,
+      "semantic_end": 8158,
+      "continuation_low": 220
+    },
+    {
+      "bank": 476,
+      "records": 40,
+      "semantic_end": 3867,
+      "continuation_low": null
+    },
+    {
+      "bank": 477,
+      "records": 74,
+      "semantic_end": 7265,
+      "continuation_low": null
+    }
+  ],
+  "runtime_observed": {
+    "first_bank_reads_by_music1_tick": [
+      [
+        346,
+        466
+      ],
+      [
+        350,
+        467
+      ],
+      [
+        354,
+        468
+      ],
+      [
+        358,
+        469
+      ],
+      [
+        362,
+        470
+      ],
+      [
+        366,
+        471
+      ],
+      [
+        370,
+        472
+      ],
+      [
+        374,
+        473
+      ],
+      [
+        377,
+        474
+      ],
+      [
+        378,
+        475
+      ],
+      [
+        381,
+        476
+      ],
+      [
+        383,
+        477
+      ]
+    ],
+    "continuations": [
+      [
+        473,
+        474
+      ],
+      [
+        475,
+        476
+      ]
+    ]
+  },
+  "expected_reference_bank_sha256": {
+    "466": "3ed8d667000d8625be583d56ca6b0370b11bd369390215c6cd9eca65911d5fc1",
+    "467": "341e6901a0498b05827f71e98a055f4dbce2de46d8347a8dac798dabc2e455cb",
+    "468": "b397111e787095513b1d06e5a992eff88c7319338a261ad631758ee7a28eda60",
+    "469": "aac2277463f761bbcb572d0d1d5b93c5fda50601d33cff07caa66fd8955ddea5",
+    "470": "5ccbd934d13a1c141bb28204c4f4445a9fdc69a0005a05afd610ce610d888d55",
+    "471": "01b016d88a9af9dd871da1eed83fbbba4f3c8b0dbc83214f766c32b23ba65644",
+    "472": "c9c64f727666c040d097c80e45e1e95168458ddc6451e02e5507dbcb36113915",
+    "473": "43e695a2ae2eb21c82a09dfdbbbe183c2085e36317f6f1dd21f9a27c318543df",
+    "474": "e7842356f3d2e5220a6103d69c8c35518dd94d32b50635b576f22f992ef3ae85",
+    "475": "39bbe17ae52fc5c5e6289f499a6b95bd2790ca4d9e24555709b071151d1e7026",
+    "476": "cf54393003f9a90bfba4837cf98c999e423563539ce7d85472f9bddaac450540",
+    "477": "00cbb56f32ca6ee53e90b9fd1414f184204cfa504aade563559634a1ab39a4ab"
+  },
+  "provenance": {
+    "pc_source": "original_glenz_reference/GLENZ/",
+    "pc_routines": [
+      "ZOOMER.C::zoomer2()",
+      "MAIN.C checkerboard/GLENZ choreography"
+    ],
+    "msx_design": "v2.43/v2.44.1 Phase A: alternating SCREEN5 pages, N-vs-N-2 absolute delta, <=96-byte literals",
+    "normalization": "one-time semantic normalization of the accepted generated Phase-A VDP stream; no Z80 code disassembly. Physical banks are not retained as source and future builds pack this logical stream."
+  },
+  "asset_sha256": "50848821a5b5e798626abe38dc6dbae30235376a3232e21c9cea6693657d35f6",
+  "controller_tables": {
+    "bank": 454,
+    "bank_offset": 2520,
+    "cpu_address_hex": "0x69D8",
+    "length": 650,
+    "layout": [
+      "tick_map.bin:256",
+      "generated frame_start_bank_lows:10",
+      "collapse_palettes.bin:320",
+      "board_palette.bin:32",
+      "beg_palette.bin:32"
+    ],
+    "tick_map_sha256": "00bad9c1a1bf8c120adb38c385b0d73c57c674f2fc7d5a1ee140fec3921099ac",
+    "collapse_palettes_sha256": "46df76c714cd729d3b2bdadea8cde7ad28e697652e8d4f2795dea7b4fa8399f5",
+    "board_palette_sha256": "b5eed309923c2febc4c0b94443ba1a270710bd2724e903742010f4d1e12ce83f",
+    "beg_palette_sha256": "650182e21aa9717784560373d59e29767936f07844d85b22602debb3b6d70e19",
+    "expected_sha256": "b00b86c689acc93f0784431d28dfd4866203fa2d5cf8040a1aa6783c4704009e"
+  }
+}

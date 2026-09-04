@@ -1,0 +1,26 @@
+{
+  "source_start_frame": 432,
+  "frames": 782,
+  "source_tick_start": 8716,
+  "source_tick_end": 10278,
+  "record_banks": 55,
+  "logical_bytes": 426136,
+  "physical_kib": 440,
+  "raw_records": 174,
+  "delta_records": 608,
+  "avg_spans": 24.267263427109974,
+  "max_record": 769,
+  "first_record": [
+    0,
+    0
+  ],
+  "second_record": [
+    0,
+    769
+  ],
+  "last_record": [
+    54,
+    744
+  ],
+  "sha256_delta": "02a5fc9ced3fa521223e72c31615798db4f8e1d57a3c07f43fb49c7ad544501d"
+}

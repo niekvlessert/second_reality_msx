@@ -1,0 +1,22 @@
+{
+  "format": "Second Reality shared GRAPHIC2 stream-controller source v1",
+  "banks": {
+    "41": {
+      "bank_offset": 6144,
+      "bytes": 395,
+      "sha256": "e7e2ff4a9ed42678c6b39297420ba60c978c82c92088a442714a324e3e5b615e"
+    },
+    "47": {
+      "bank_offset": 6144,
+      "bytes": 583,
+      "sha256": "b4570fab81c4cdff3671a5596d4db726576cde13272ddb0dbb9b2187e17f2968"
+    },
+    "61": {
+      "bank_offset": 6144,
+      "bytes": 615,
+      "sha256": "9926e5f56e3e19a61dab88a1b5e71f7c30db4bbdb30dbf57e43da85202f47fc7"
+    }
+  },
+  "shared_runtime": "resident_stream_330_common.inc",
+  "note": "Controllers execute mapped at $7800. Their embedded stream runtimes are copied to RAM $C8F2 before execution. Bank47 secondary palette remains independently owned by dots_palette at $7A47."
+}

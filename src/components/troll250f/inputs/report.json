@@ -1,0 +1,103 @@
+{
+  "effect": "TROLL/ape GRAPHIC2 corrected source-colour entrance + impact",
+  "source": "original TECHNO/TROLL.UP decoded directly; dedicated V9958 skin/steel/background palette",
+  "palette_rgb3": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      2
+    ],
+    [
+      2,
+      2,
+      3
+    ],
+    [
+      3,
+      4,
+      4
+    ],
+    [
+      4,
+      5,
+      6
+    ],
+    [
+      2,
+      1,
+      3
+    ],
+    [
+      3,
+      2,
+      4
+    ],
+    [
+      3,
+      4,
+      6
+    ],
+    [
+      2,
+      1,
+      0
+    ],
+    [
+      3,
+      1,
+      1
+    ],
+    [
+      4,
+      2,
+      1
+    ],
+    [
+      4,
+      3,
+      1
+    ],
+    [
+      5,
+      4,
+      2
+    ],
+    [
+      6,
+      5,
+      3
+    ],
+    [
+      3,
+      3,
+      3
+    ],
+    [
+      4,
+      4,
+      4
+    ]
+  ],
+  "palette_colours": 16,
+  "frames": 77,
+  "entrance_frames": 40,
+  "ripple_frames": 37,
+  "fps": 52,
+  "static_blob_bytes": 14336,
+  "frame_bytes": 59136,
+  "pack10_banks": 8,
+  "physical_total_kib": 80,
+  "base_quantisation_rgb_rmse_8bit_vs_original": 12.486993789672852,
+  "dictionary_exact_pixel_fraction": 0.9148387826366342,
+  "dictionary_rgb_rmse_8bit_vs_reduced": 10.935055333079385,
+  "motion": "source KOE.C entrance/ripple positions resampled 70Hz->52Hz",
+  "sha256": {
+    "static": "e69386fe13b40e1d8935517fb34ed8b9302ea1463870592f346d787c108e9131",
+    "frames": "7966e9fd56cb98d9870eb0e561e31e9b64cc27b071865a6039519f70703c1f18"
+  }
+}

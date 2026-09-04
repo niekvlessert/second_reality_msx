@@ -1,0 +1,10 @@
+{
+  "frames": 901,
+  "bytes": 2566048,
+  "visual_tile_signatures_exact": 901,
+  "avg_n2_byte_diffs": 884.7174638487209,
+  "avg_pattern_byte_diffs": 629.5773081201335,
+  "avg_name_byte_diffs": 254.58954393770856,
+  "avg_color_byte_diffs": 0.5506117908787542,
+  "avg_kept_name_tiles": 513.4104560622915
+}

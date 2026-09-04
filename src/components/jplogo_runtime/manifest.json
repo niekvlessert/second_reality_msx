@@ -1,0 +1,10 @@
+{
+  "format": "Second Reality JP-logo controller source v1",
+  "bank": 696,
+  "bank_offset": 6144,
+  "cpu_origin": "0x7800",
+  "length": 373,
+  "sha256": "7668030040ab1ce55f4693a3d33a528befdab71a80d80739fb888e3a9b49d750",
+  "runtime_copy": "0x78A6..0x7954 -> 0xC8F2..0xC9A0",
+  "stale_lower_bank_range": "0x0000..0x17FF intentionally blank; renderer maps bank54 before reading 24-byte frame records"
+}

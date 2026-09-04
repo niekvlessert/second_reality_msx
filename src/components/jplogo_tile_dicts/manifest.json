@@ -1,0 +1,21 @@
+{
+  "format": "Second Reality JP-logo 32-byte tile dictionaries v1",
+  "entries": [
+    {
+      "bank": 697,
+      "asset": "assets/dictionary_a_256x32.bin",
+      "entries": 256,
+      "entry_bytes": 32,
+      "sha256": "0243eeb9c8369328f32a40d801990d0c16a4bc2ebe75f3d6d1edc4bd6c76baf0"
+    },
+    {
+      "bank": 698,
+      "asset": "assets/dictionary_b_256x32.bin",
+      "entries": 256,
+      "entry_bytes": 32,
+      "sha256": "9e62cf9cc59676ca89716c81ea19c109dbaef9dfe74403c60b25d96e6ca723b8"
+    }
+  ],
+  "third_dictionary_note": "The third 256x32 dictionary used by the renderer is legacy bank1013, already source-owned through U2E and relocated to bank53 in v0.9.",
+  "runtime_note": "Bank696 $78D2/C919 consumes 8 indices per dictionary and copies 8x32 bytes through VDP port $98."
+}

@@ -1,0 +1,10 @@
+{
+  "format": "GRAPHIC2 static dictionary for v2.52 lens scene",
+  "patterns_bytes": 6144,
+  "colors_bytes": 6144,
+  "patterns_sha256": "e23e426c4738df765ba406e9b2b58a86fc2add5409e6414c510974f792fb5abb",
+  "colors_sha256": "093a2986c0e8ddd31261fcb7a0702ef670a9a908d8a156ad055b5b3932397a5b",
+  "historical_generator_status": "dictionary bytes preserved as logical VDP assets; inherited v2.45 dictionary generator not recovered",
+  "pattern_bank": 40,
+  "color_bank": 41
+}

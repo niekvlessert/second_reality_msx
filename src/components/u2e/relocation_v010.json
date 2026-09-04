@@ -1,0 +1,67 @@
+{
+  "version": "v0.10",
+  "reason": "v0.10 keeps the proven v0.9 high-bank relocation and canonicalizes five byte-identical U2E payload banks (old banks 1016..1020) onto destination bank 56. Destinations 57,58,59,68 are retired to FF.",
+  "source_banks": [
+    1008,
+    1009,
+    1010,
+    1011,
+    1012,
+    1013,
+    1014,
+    1015,
+    1016,
+    1017,
+    1018,
+    1019,
+    1020,
+    1021
+  ],
+  "destination_banks": [
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    69
+  ],
+  "bank_map": {
+    "1008": 48,
+    "1009": 49,
+    "1010": 50,
+    "1011": 51,
+    "1012": 52,
+    "1013": 53,
+    "1014": 54,
+    "1015": 55,
+    "1016": 56,
+    "1017": 56,
+    "1018": 56,
+    "1019": 56,
+    "1020": 56,
+    "1021": 69
+  },
+  "compact_bank_count": 1024,
+  "compact_bytes": 8388608,
+  "saved_vs_8MiB_bytes": 0,
+  "expected_compact_sha256": "",
+  "expected_full_sha256": "6543bc3a2231b05180e3ef96cb3500cdd5192878e4ec35c832498c0c9b6665e5",
+  "deduplicated_source_banks": [
+    1017,
+    1018,
+    1019,
+    1020
+  ],
+  "canonical_source_bank": 1016,
+  "canonical_destination_bank": 56,
+  "retired_destination_banks": [
+    57,
+    58,
+    59,
+    68
+  ]
+}

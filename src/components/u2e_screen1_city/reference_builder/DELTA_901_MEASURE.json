@@ -1,0 +1,20 @@
+{
+  "frames": 901,
+  "frame_size": 2848,
+  "merge_gap": 4,
+  "raw_bytes": 2566048,
+  "delta_stream_bytes": 1319077,
+  "ratio_pct": 51.40500099764307,
+  "saved_bytes": 1246971,
+  "full_records": 2,
+  "delta_records": 899,
+  "avg_delta_record_bytes": 1460.9332591768632,
+  "median_delta_record_bytes": 1453,
+  "max_delta_record_bytes": 2696,
+  "avg_vram_write_bytes": 1164.662958843159,
+  "median_vram_write_bytes": 1116,
+  "max_vram_write_bytes": 2592,
+  "avg_runs": 98.0901001112347,
+  "max_runs": 155,
+  "offline_reconstruction": "901/901 byte-exact"
+}

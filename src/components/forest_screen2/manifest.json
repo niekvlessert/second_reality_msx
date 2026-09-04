@@ -1,0 +1,26 @@
+{
+  "format": "FST1 bank-independent GRAPHIC2 N-vs-N-2 frame records",
+  "frames": 693,
+  "raw_frames": 2,
+  "packed_frames": 691,
+  "logical_bytes": 80950,
+  "logical_file_sha256": "6b2ecfb45ed45390663f6deb8bc3778bb27f2dc37bfc0e16be6eec3f3208e938",
+  "patterns_sha256": "eb37de3a29812226c56c1f74ca418a2e9366464fc6fbf719150a80a079559dd7",
+  "colors_sha256": "fcaaf67fc27a9ef66d4b275c9817e5adb96aae24eb6a17edb27b52ebd73ddf98",
+  "physical_bank_sequence": [
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38
+  ],
+  "packing": "greedy complete-record 8KiB packing; bit7 in each physical record marks that the next frame starts in the next bank",
+  "source_status": "record ABI comes from preserved FOREST helper source; current 693-frame payload recovered losslessly at logical record boundary",
+  "terminal_continuation": true,
+  "terminal_continuation_note": "Historical final frame sets bit7 and advances source bank to 39 even though no later frame is consumed; retained byte-exact."
+}

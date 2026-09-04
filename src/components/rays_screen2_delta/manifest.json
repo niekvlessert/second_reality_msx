@@ -1,0 +1,64 @@
+{
+  "format": "Second Reality RAYS GRAPHIC2 N-vs-N-2 semantic stream v1",
+  "asset": "logical_frames.ray1",
+  "asset_sha256": "e7e3cb3f528e78dea8d56aba04406cd3229c48fc4f459e1fc2894a5612b94b1a",
+  "static_preload": "static_preload_8x1536.bin",
+  "static_preload_sha256": "d959b7f58f18b72b711b19f581dee0ef4d4e2de4616c65ec7642178380df4190",
+  "frame_count": 770,
+  "bank_size": 8192,
+  "bank_sequence": [
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    687,
+    688,
+    689,
+    690,
+    691,
+    692,
+    693,
+    694
+  ],
+  "controller_bank": 61,
+  "controller_bank_table_offset": 7936,
+  "controller_bank_table_entry_size": 2,
+  "controller_bank_table_length": 28,
+  "static_chunks": [
+    {
+      "bank": 60,
+      "offset": 0,
+      "length": 6144
+    },
+    {
+      "bank": 61,
+      "offset": 0,
+      "length": 6144
+    }
+  ],
+  "bulk_frames": 4,
+  "delta_frames": 766,
+  "delta_runs": 15379,
+  "literal_bytes": 73019,
+  "semantic_record_bytes": 108385,
+  "expected_bank_sha256": {
+    "62": "678414b4214ce8d7a3f8df262e47732df19f259334c20503a3ed248000129c6b",
+    "63": "40424b75b1fcea688e0944a4a506bd1f93190de4015c0fb1d4e90c1ffda5f0e4",
+    "64": "6fd1d97261a5eeec1976ceb6e50b6be3b710482e9a8186ea635ea7c76c8e6207",
+    "65": "16b133d950146e77cc17a8b7765690cbaaeb054d93192d07834962d574074b35",
+    "66": "b89ada65f72d01712e32359b55d65f4064f9141fc69e3444c5a453fab9c19469",
+    "67": "94d609f8e1e62e1bf2deed415579017ba90d27cde0150098d8da41f72a16c2a0",
+    "687": "7416974d51e3fab6151083b10373f166caac0a735738c333954633225cd08444",
+    "688": "bc4b003fc7d7e25e902c645e582935d66f259b8fe6e62e5b12ea187913de09c2",
+    "689": "f69bc5b64d92d95e4c0da99adc6a9a6ec9b65b7339d93f4f2102ad06bca9503b",
+    "690": "a6f58a2d282e76117a0e0b6310d157b684109f4c2d14f32a5ac7f40a2bc7d96f",
+    "691": "0a92aa4adb82539dc65a0fae494875dc1e6df2ae90dff60dcd65f5c1a097cdcf",
+    "692": "ca406eaacd127056ef8b4fb97f08ef0d610684a7e1068bd3b912ac7ff21f9453",
+    "693": "db8b73ff9d4f577b2dec45c2c5cbe5d07a317ae8616058b5767a520865d0e2c4",
+    "694": "db2678d4f5ad6a399cb8ff089efa1fb885ff5a538cecfe445de9f6416d48c128"
+  },
+  "reference_rom_sha256": "6543bc3a2231b05180e3ef96cb3500cdd5192878e4ec35c832498c0c9b6665e5",
+  "note": "Recovered bank-independent logical RAYS records from accepted current runtime grammar. Build does not read reference ROM."
+}

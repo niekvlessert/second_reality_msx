@@ -1,0 +1,340 @@
+{
+  "format": "VLS1 logical bank-independent VRAM literal frames",
+  "frame_count": 27,
+  "thresholds": [
+    7,
+    10,
+    14,
+    17,
+    21,
+    24,
+    27,
+    31,
+    34,
+    38,
+    41,
+    45,
+    48,
+    51,
+    55,
+    62,
+    68,
+    75,
+    82,
+    89,
+    96,
+    103,
+    110,
+    116,
+    123,
+    130,
+    137
+  ],
+  "entries": [
+    {
+      "index": 0,
+      "threshold": 7,
+      "old_start_bank": 413,
+      "length": 99,
+      "records": 13,
+      "literal_bytes": 57,
+      "sha256": "d324f051e4a8a424ac5c73064c813ef1255a1917f2bc16c15b72d5ebf0bb05fa",
+      "asset_offset": 0
+    },
+    {
+      "index": 1,
+      "threshold": 10,
+      "old_start_bank": 414,
+      "length": 145,
+      "records": 16,
+      "literal_bytes": 94,
+      "sha256": "0a2c3489c6e45c46b2d56be7151db9ae0cd8563ba0ef0e2b85a5775ed8d27f2d",
+      "asset_offset": 99
+    },
+    {
+      "index": 2,
+      "threshold": 14,
+      "old_start_bank": 415,
+      "length": 201,
+      "records": 24,
+      "literal_bytes": 126,
+      "sha256": "4a8f05671203c30097ac81724ba3ba6313087fdb13879e527242cc8127e832ff",
+      "asset_offset": 244
+    },
+    {
+      "index": 3,
+      "threshold": 17,
+      "old_start_bank": 416,
+      "length": 218,
+      "records": 32,
+      "literal_bytes": 119,
+      "sha256": "22279dd602ca3bd1665f43c8eb9cace8992b30bb50e5efedb7359ee57e8c081a",
+      "asset_offset": 445
+    },
+    {
+      "index": 4,
+      "threshold": 21,
+      "old_start_bank": 417,
+      "length": 221,
+      "records": 36,
+      "literal_bytes": 110,
+      "sha256": "4684dd5763b6429c2805b2a3c1fccdda440b4970ef81f8eea3346b8dfd039b68",
+      "asset_offset": 663
+    },
+    {
+      "index": 5,
+      "threshold": 24,
+      "old_start_bank": 418,
+      "length": 224,
+      "records": 39,
+      "literal_bytes": 104,
+      "sha256": "56ed24ff0c36e83790c6447340eef82c35bd2711387a5aac2e40d5dc72c8e3c9",
+      "asset_offset": 884
+    },
+    {
+      "index": 6,
+      "threshold": 27,
+      "old_start_bank": 419,
+      "length": 261,
+      "records": 39,
+      "literal_bytes": 141,
+      "sha256": "ebb43a87d205f25ce954ff34d9536286d76222c5e0d2ef9bef4b40fb2fb5282a",
+      "asset_offset": 1108
+    },
+    {
+      "index": 7,
+      "threshold": 31,
+      "old_start_bank": 420,
+      "length": 321,
+      "records": 40,
+      "literal_bytes": 198,
+      "sha256": "4c37a7b512771bacf91a0087c7a1a3d46663c05ca1b534d35e92dbb22e2f9aea",
+      "asset_offset": 1369
+    },
+    {
+      "index": 8,
+      "threshold": 34,
+      "old_start_bank": 421,
+      "length": 419,
+      "records": 44,
+      "literal_bytes": 284,
+      "sha256": "67ada233440de390f8cfb6528b2c768eccde11a340b45aa6b0102b6836935274",
+      "asset_offset": 1690
+    },
+    {
+      "index": 9,
+      "threshold": 38,
+      "old_start_bank": 422,
+      "length": 509,
+      "records": 42,
+      "literal_bytes": 380,
+      "sha256": "9d8ab4b5fb27d822bd4c3772c355ae7e4a0b6d7bf6e2c64add5b2812c846dcaa",
+      "asset_offset": 2109
+    },
+    {
+      "index": 10,
+      "threshold": 41,
+      "old_start_bank": 423,
+      "length": 635,
+      "records": 44,
+      "literal_bytes": 500,
+      "sha256": "ad6b8a4dbfa240b13313d4e0a5687034603f4e32150a711788d547623d64765f",
+      "asset_offset": 2618
+    },
+    {
+      "index": 11,
+      "threshold": 45,
+      "old_start_bank": 424,
+      "length": 739,
+      "records": 44,
+      "literal_bytes": 604,
+      "sha256": "3f66789583612c683f85296b4efd025bf2bbacf43b74ef5575e3d871343d0271",
+      "asset_offset": 3253
+    },
+    {
+      "index": 12,
+      "threshold": 48,
+      "old_start_bank": 425,
+      "length": 860,
+      "records": 43,
+      "literal_bytes": 728,
+      "sha256": "a3ecc7ce79d9ad2a190548d3b5b657eb0fd66cedbd568e5b76b399305359f197",
+      "asset_offset": 3992
+    },
+    {
+      "index": 13,
+      "threshold": 51,
+      "old_start_bank": 426,
+      "length": 996,
+      "records": 52,
+      "literal_bytes": 837,
+      "sha256": "accce2c7ee84b7e07e61942190aafb795760753efb73f2e085f228c779907cba",
+      "asset_offset": 4852
+    },
+    {
+      "index": 14,
+      "threshold": 55,
+      "old_start_bank": 427,
+      "length": 1173,
+      "records": 55,
+      "literal_bytes": 1005,
+      "sha256": "00ef4a983d13d2d90d26a9d763ecb280f00c7ca86f429b8bcf460ff45d9476cf",
+      "asset_offset": 5848
+    },
+    {
+      "index": 15,
+      "threshold": 62,
+      "old_start_bank": 428,
+      "length": 1544,
+      "records": 55,
+      "literal_bytes": 1376,
+      "sha256": "0f6e56eee7086aa3cb543bfb7f303cbb5f4a753c816ce0abe6c1cd9ab46ddad1",
+      "asset_offset": 7021
+    },
+    {
+      "index": 16,
+      "threshold": 68,
+      "old_start_bank": 429,
+      "length": 2127,
+      "records": 53,
+      "literal_bytes": 1965,
+      "sha256": "a6afaefa250c246db995e0126de0b0783ccfe299b38204364d7ea2b0d23e6fa4",
+      "asset_offset": 8565
+    },
+    {
+      "index": 17,
+      "threshold": 75,
+      "old_start_bank": 430,
+      "length": 2701,
+      "records": 51,
+      "literal_bytes": 2545,
+      "sha256": "82947a406700fe249bbf8cce18769490528f5cf2d281dce5240ff9ab46fd7d75",
+      "asset_offset": 10692
+    },
+    {
+      "index": 18,
+      "threshold": 82,
+      "old_start_bank": 431,
+      "length": 3269,
+      "records": 70,
+      "literal_bytes": 3056,
+      "sha256": "b6bf96d819cb2b7f75f2c3d93781ad918b00794dd70e61d5ed5f590c1018b871",
+      "asset_offset": 13393
+    },
+    {
+      "index": 19,
+      "threshold": 89,
+      "old_start_bank": 432,
+      "length": 3844,
+      "records": 85,
+      "literal_bytes": 3586,
+      "sha256": "a4e7075db1b13d80ebabd301b281a84606d2bdcd9eb6be80974f7a48ecf69c93",
+      "asset_offset": 16662
+    },
+    {
+      "index": 20,
+      "threshold": 96,
+      "old_start_bank": 433,
+      "length": 4675,
+      "records": 147,
+      "literal_bytes": 4231,
+      "sha256": "6ad61601134e45b89c93fc685c7ba4ecb1a98450cdaae52fcc3c2be2ac09f7e6",
+      "asset_offset": 20506
+    },
+    {
+      "index": 21,
+      "threshold": 103,
+      "old_start_bank": 434,
+      "length": 5936,
+      "records": 181,
+      "literal_bytes": 5390,
+      "sha256": "d7b257f8c7f77aad3d70bf2e8b8f506f80711a7bf6491c57b3c846ef56867f95",
+      "asset_offset": 25181
+    },
+    {
+      "index": 22,
+      "threshold": 110,
+      "old_start_bank": 435,
+      "length": 7014,
+      "records": 188,
+      "literal_bytes": 6447,
+      "sha256": "ecc3298f70c9b722936cdaaf5d4fab2d584e9d4e629f4284653883c23e20b093",
+      "asset_offset": 31117
+    },
+    {
+      "index": 23,
+      "threshold": 116,
+      "old_start_bank": 436,
+      "length": 8683,
+      "records": 188,
+      "literal_bytes": 8116,
+      "sha256": "9072bd0b834438af6934a0a8b5b991264744bd271bf96838723fe7906a75e427",
+      "asset_offset": 38131
+    },
+    {
+      "index": 24,
+      "threshold": 123,
+      "old_start_bank": 438,
+      "length": 10938,
+      "records": 222,
+      "literal_bytes": 10269,
+      "sha256": "1fb811c8da87ce88877ea633b1f9e3f675a6b8968b68a49a9f5de31f025d5997",
+      "asset_offset": 46814
+    },
+    {
+      "index": 25,
+      "threshold": 130,
+      "old_start_bank": 440,
+      "length": 13199,
+      "records": 309,
+      "literal_bytes": 12269,
+      "sha256": "e5a4568ae8d0c634521b6e46e169cb3a185ee1fe81da942d11220464a4fb8511",
+      "asset_offset": 57752
+    },
+    {
+      "index": 26,
+      "threshold": 137,
+      "old_start_bank": 442,
+      "length": 18838,
+      "records": 311,
+      "literal_bytes": 17902,
+      "sha256": "78a8749d3e001e7eacc97d15cf0e50c65d134b743f43ee13c497bac9add621c1",
+      "asset_offset": 70951
+    }
+  ],
+  "source_bank_table": 412,
+  "data_start_bank": 413,
+  "alignment": 256,
+  "packing_rules": [
+    "frame start aligned to 256 bytes",
+    "preserve historical bank-boundary crossing count per frame",
+    "no OTIR literal may cross an 8-KiB bank boundary"
+  ],
+  "runtime_patch": {
+    "bank": 256,
+    "offset": 910,
+    "length": 17,
+    "old_cycles": 81,
+    "new_cycles": 81
+  },
+  "retired_banks": [
+    427,
+    428,
+    429,
+    430,
+    431,
+    432,
+    433,
+    434,
+    435,
+    436,
+    437,
+    438,
+    439,
+    440,
+    441,
+    442,
+    443,
+    444
+  ]
+}

@@ -1,0 +1,14 @@
+Second Reality MSX2/V9938 v2.99K programmer source package
+
+Outputs from the validated source tree:
+- SECOND_REALITY_V9938_v2.99K_NEO8.rom
+  SHA-256 3cbbe0647d2f00c517be10e62928e3c55a17b64586c6c2f0c0f936762384f7ac
+- SECOND_REALITY_V9938_v2.99K_ASCIIEX8_8KB.rom
+  SHA-256 8154cc3ff8174bbecb9e423006e577684442fe73859dc400369a79ce21eaaa6d
+
+v2.99K keeps all 901 SCREEN1 city frames and compacts their storage to 134
+8 KiB data banks, releasing banks 669..686 (18 banks / 144 KiB).
+
+The source package intentionally omits disposable build/, dist/, .buildcache/,
+component generated/ directories and Python caches. reference/known_good contains
+the validated v2.99K ROMs for byte-for-byte verification only.

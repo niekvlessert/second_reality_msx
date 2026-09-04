@@ -1,0 +1,101 @@
+{
+  "format": "Second Reality bank28 lens controller source v1",
+  "bank": 28,
+  "bank_offset": 6144,
+  "bytes": 1269,
+  "controller": {
+    "rom_origin": 30720,
+    "bytes": 465,
+    "source": "controller_7800.asm"
+  },
+  "resident": {
+    "storage_origin": 31185,
+    "ram_origin": 51442,
+    "bytes": 292,
+    "source": "resident_c8f2.asm"
+  },
+  "palettes": {
+    "rom_origin": 31477,
+    "record_count": 16,
+    "record_bytes": 32,
+    "source": "palettes_16x32.json"
+  },
+  "composed_ranges": [
+    {
+      "bank_offset": 6214,
+      "length": 2,
+      "owner": "v252m_timing_records"
+    },
+    {
+      "bank_offset": 6226,
+      "length": 2,
+      "owner": "v252m_timing_records"
+    },
+    {
+      "bank_offset": 6237,
+      "length": 2,
+      "owner": "v252m_timing_records"
+    },
+    {
+      "bank_offset": 6259,
+      "length": 2,
+      "owner": "v252m_timing_records"
+    },
+    {
+      "bank_offset": 6271,
+      "length": 2,
+      "owner": "v252m_timing_records"
+    },
+    {
+      "bank_offset": 6283,
+      "length": 2,
+      "owner": "v252m_timing_records"
+    },
+    {
+      "bank_offset": 6295,
+      "length": 2,
+      "owner": "v252m_timing_records"
+    },
+    {
+      "bank_offset": 6307,
+      "length": 2,
+      "owner": "v252m_timing_records"
+    },
+    {
+      "bank_offset": 6319,
+      "length": 2,
+      "owner": "v252m_timing_records"
+    },
+    {
+      "bank_offset": 6331,
+      "length": 2,
+      "owner": "v252m_timing_records"
+    },
+    {
+      "bank_offset": 6343,
+      "length": 2,
+      "owner": "v252m_timing_records"
+    },
+    {
+      "bank_offset": 6429,
+      "length": 2,
+      "owner": "v252m_timing_records"
+    },
+    {
+      "bank_offset": 6526,
+      "length": 2,
+      "owner": "v252m_timing_records"
+    },
+    {
+      "bank_offset": 6536,
+      "length": 1,
+      "owner": "v252k_lens_preload_threshold"
+    },
+    {
+      "bank_offset": 6807,
+      "length": 94,
+      "owner": "v252k_lens_preload_helper"
+    }
+  ],
+  "note": "The template leaves existing v252m timing operands, v252k threshold, and v252k 94-byte lens preload helper as FF holes; those canonical generators compose them later."
+}

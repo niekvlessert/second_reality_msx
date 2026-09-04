@@ -1,0 +1,72 @@
+{
+  "format": "Second Reality bank255 final/opening resource pack v1",
+  "bank": 255,
+  "blank_fill": 255,
+  "palettes_a": {
+    "offset": 0,
+    "count": 32,
+    "bytes_per_palette": 32,
+    "bytes": 1024,
+    "sha256": "82598c66d0f8d271b73f62ebdc6b664f4fe587a0b64410b869f6d579ba1ddfb5",
+    "runtime_note": "bank0 sub_5B0F maps FF, selects 32-byte palette record with index*32 plus base 0000/0200"
+  },
+  "sparse_vdp_streams": [
+    {
+      "index": 0,
+      "offset": 1024,
+      "end_exclusive": 2253,
+      "encoded_bytes": 1229,
+      "record_count": 49,
+      "literal_bytes": 1079,
+      "final_logical_vdp_offset": 15667,
+      "sha256": "60ef4e858b3b50774a5e157c6679032016a21e3a35f90134366343b56cb7b5ae"
+    },
+    {
+      "index": 1,
+      "offset": 2253,
+      "end_exclusive": 3453,
+      "encoded_bytes": 1200,
+      "record_count": 68,
+      "literal_bytes": 993,
+      "final_logical_vdp_offset": 16217,
+      "sha256": "8e2c08bda985b8d92f72e3b940787d5326c85060fe84fb11b26f8d7b19cadbef"
+    },
+    {
+      "index": 2,
+      "offset": 3453,
+      "end_exclusive": 4500,
+      "encoded_bytes": 1047,
+      "record_count": 49,
+      "literal_bytes": 897,
+      "final_logical_vdp_offset": 15438,
+      "sha256": "d4abc41d8cd7cad582e7bb77c05cb35eb647f300e72f9636c708ab204cb1d618"
+    },
+    {
+      "index": 3,
+      "offset": 4500,
+      "end_exclusive": 5481,
+      "encoded_bytes": 981,
+      "record_count": 50,
+      "literal_bytes": 828,
+      "final_logical_vdp_offset": 15432,
+      "sha256": "7c0b0f36f1fd9b76e8ba42c0409cb3ce38765a00c981b6a0e708b5504d34c192"
+    }
+  ],
+  "palettes_b": {
+    "offset": 5481,
+    "count": 24,
+    "bytes_per_palette": 32,
+    "bytes": 768,
+    "sha256": "271eb01d5f5d1f1543f92a10bd17f2fbf444f7eb39f432b2833eac1bcd722497",
+    "runtime_note": "bank245 lc3E4 maps FF and emits 32 bytes from 7569 + index*32; live callers include indices 0..7, 15, 16"
+  },
+  "lookup": {
+    "offset": 6249,
+    "count": 154,
+    "bytes": 154,
+    "sha256": "edf8d513796cc613418aaf1d9fc3f62124af0eab9640cc3613aba7cd11eee618",
+    "runtime_note": "bank245 C450 maps FF, reads 7869 + index for index < 0x9A, adds 8 and selects palette"
+  },
+  "used_end_exclusive": 6403,
+  "tail_fill": "FF"
+}

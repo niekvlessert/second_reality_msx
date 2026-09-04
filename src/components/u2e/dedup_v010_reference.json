@@ -1,0 +1,20 @@
+{
+  "v09_sha256": "4b8b33d4fae449310e7e34865a2c09ae16807b9cb9936729007d01471390fb09",
+  "v10_sha256": "43e1db12e03877b1b1c729cae87a295b092a6da5cf82d39c767e4dd4de644402",
+  "canonical_source_bank": 1016,
+  "canonical_destination_bank": 56,
+  "v09_destinations": {
+    "1016": 56,
+    "1017": 57,
+    "1018": 58,
+    "1019": 59,
+    "1020": 68
+  },
+  "v10_destination": 56,
+  "retired_v10_destinations": [
+    57,
+    58,
+    59,
+    68
+  ]
+}

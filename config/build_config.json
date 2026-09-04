@@ -1,0 +1,13 @@
+{
+  "format": "Second Reality clean source build config v1",
+  "target": "v2.99K compact SCREEN1 city + late SCREEN2 plasma + dual NEO-8/ASCII-EX8 export",
+  "rom_size": 8388608,
+  "blank_fill": 255,
+  "expected_clean_rom_sha256": "3cbbe0647d2f00c517be10e62928e3c55a17b64586c6c2f0c0f936762384f7ac",
+  "compat_payload_bytes": 0,
+  "compat_banks": 0,
+  "base_rom_input_required": false,
+  "output_rom_name": "SECOND_REALITY_V9938_v2.99K_NEO8.rom",
+  "ascii_ex8_output_rom_name": "SECOND_REALITY_V9938_v2.99K_ASCIIEX8_8KB.rom",
+  "expected_ascii_ex8_rom_sha256": "8154cc3ff8174bbecb9e423006e577684442fe73859dc400369a79ce21eaaa6d"
+}

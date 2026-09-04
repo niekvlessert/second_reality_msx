@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "bank": 6,
+  "cpu_window": "0x6000",
+  "pointer_table": [
+    "0x6004",
+    "0x6F84"
+  ],
+  "format": "vram_address:u16le,length:u8,literal[length]; length=0 terminates",
+  "streams": [
+    {
+      "index": 0,
+      "pointer": 24580,
+      "record_count": 78,
+      "literal_bytes": 3731,
+      "encoded_bytes": 3968,
+      "end_pointer": 28548
+    },
+    {
+      "index": 1,
+      "pointer": 28548,
+      "record_count": 96,
+      "literal_bytes": 3446,
+      "encoded_bytes": 3737,
+      "end_pointer": 32285
+    }
+  ],
+  "used_bytes": 7709,
+  "used_sha256": "ee52e88c4571b2537b09186e1d1d7906fb36c8acdbf729bf5eb12a222491d230"
+}

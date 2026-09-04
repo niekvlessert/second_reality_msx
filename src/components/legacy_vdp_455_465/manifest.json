@@ -1,0 +1,104 @@
+{
+  "format": "Second Reality legacy VDP preload/delta semantic source v1",
+  "bank_size": 8192,
+  "preloads": [
+    {
+      "name": "preload_a",
+      "banks": [
+        455,
+        456
+      ],
+      "raw_bytes": 27136,
+      "encoded_bytes": 10534,
+      "raw_sha256": "4115ef207d075f9238f3ea01a58685c65f57457b20272653b21f2cc114880a9f"
+    },
+    {
+      "name": "preload_b",
+      "banks": [
+        457,
+        458
+      ],
+      "raw_bytes": 27136,
+      "encoded_bytes": 10497,
+      "raw_sha256": "0c9500a80de4281b1496416dfa50946623008cb999498bee99445766071307b3"
+    },
+    {
+      "name": "preload_c",
+      "banks": [
+        460,
+        461
+      ],
+      "raw_bytes": 27136,
+      "encoded_bytes": 12223,
+      "raw_sha256": "29e0b9ee234f05298a3d365e5808c981f4d9a1d778fccf39b17f0176a53d5537"
+    },
+    {
+      "name": "preload_d",
+      "banks": [
+        463,
+        464
+      ],
+      "raw_bytes": 27136,
+      "encoded_bytes": 10456,
+      "raw_sha256": "ead9f028a01db60c5c532cbaf40eb3bb81127c7d9f807c101cf3e078cf98be90"
+    },
+    {
+      "name": "preload_e",
+      "banks": [
+        465
+      ],
+      "raw_bytes": 27136,
+      "encoded_bytes": 6432,
+      "raw_sha256": "ff4bde19eec33a21f1a06f2bc8a60dea6f5a7655548003a8c7b28b8bb2991c7f"
+    }
+  ],
+  "delta459": {
+    "frames": 5,
+    "records": [
+      141,
+      187,
+      184,
+      171,
+      0
+    ],
+    "logical_asset": "assets/delta_bank459_frames.ldr1",
+    "asset_sha256": "a44d1d4d66fe4deef2b23c539910de8561c8a9230b68a1d0fbbbc865325387ca",
+    "meaningful_bytes": 3721
+  },
+  "delta462": {
+    "frames": 1,
+    "records": [
+      160
+    ],
+    "logical_asset": "assets/delta_bank462_frame.ldr1",
+    "asset_sha256": "04f62d15cb6a04fd92d4b35b0f9b932d183d4770da079b2fe1a589bee97b7742",
+    "meaningful_bytes": 3654
+  },
+  "physical_banks": [
+    455,
+    456,
+    457,
+    458,
+    459,
+    460,
+    461,
+    462,
+    463,
+    464,
+    465
+  ],
+  "expected_bank_sha256": {
+    "455": "5e41a6d195dd130e77d5a3c85fb2f91a1f115c3c5af1255eba45a1b47c5cacdb",
+    "456": "50f68693f2e37c6549d41e7b236bd6169cdb6417fd8af203a654825743b9768d",
+    "457": "4f7a21d27a06b9dd7aced736b91994d5d92bfafc6934d1c81f377031aa33752f",
+    "458": "93b9395ea71bce51e3c55599015ca9417daa56a97b7c86f80d59d29aa7851e4c",
+    "459": "35ea565e9f303d6f6da8a30b4969570f1ebdd1b59b93350270861efcbae06e88",
+    "460": "69a553e4b198cb5e18a492241d8f4f6c509a28dd17b9b8197eb58918bee2825c",
+    "461": "a0bc221b199df3f21fb5ad7445cae9223ee8d5a846b5a72ec6d2c3d5a6e41f98",
+    "462": "f812e46d26f98332b41d4f5c89a876929019de9cb29db0c5645546c6ce6e3f18",
+    "463": "30cf11f6e104273b54f7c4fb4dfc430ba2d091e34bc2057ae9c188596a497ca4",
+    "464": "0ece6f3c79b6110106639112b4f0e3b77d16647d1f2450002a9c5f779c1ecaa9",
+    "465": "dc03e72565bff9b6f1a1057c03d80f02b6501f818f14d51f0f355adfcd4dce4b"
+  },
+  "note": "Five RLE preloads are stored as decompressed 27136-byte VDP images and deterministically re-encoded. Banks 459/462 are stored as bank-independent delta record frames. No historical ROM is read by the build."
+}

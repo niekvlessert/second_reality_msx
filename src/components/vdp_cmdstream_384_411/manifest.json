@@ -1,0 +1,533 @@
+{
+  "format": "Second Reality active VDP command stream recovery v1",
+  "source_layout": {
+    "palette_bank": 384,
+    "static_banks": [
+      385,
+      386,
+      387,
+      388
+    ],
+    "table_bank": 389,
+    "payload_banks": "390..411"
+  },
+  "frame_count_historical": 261,
+  "active_frame_count": 49,
+  "active_indices": [
+    4,
+    8,
+    12,
+    16,
+    21,
+    25,
+    31,
+    36,
+    42,
+    48,
+    54,
+    64,
+    74,
+    83,
+    89,
+    95,
+    101,
+    106,
+    111,
+    115,
+    120,
+    124,
+    129,
+    133,
+    142,
+    150,
+    155,
+    161,
+    166,
+    171,
+    176,
+    181,
+    185,
+    190,
+    194,
+    199,
+    203,
+    208,
+    212,
+    217,
+    221,
+    225,
+    230,
+    234,
+    238,
+    242,
+    246,
+    250,
+    254
+  ],
+  "active_frames_bytes": 27923,
+  "record_format": "u16 record_count followed by record_count * 5-byte VDP command records",
+  "static_vdp_bytes": 27136,
+  "palette_bytes": 32,
+  "entries": [
+    {
+      "index": 4,
+      "source_bank": 390,
+      "source_ptr": 24584,
+      "record_count": 0,
+      "asset_offset": 0,
+      "length": 2,
+      "sha256": "96a296d224f285c67bee93c30f8a309157f0daa35dc5b87e410b78630a09cfc7"
+    },
+    {
+      "index": 8,
+      "source_bank": 390,
+      "source_ptr": 24592,
+      "record_count": 0,
+      "asset_offset": 2,
+      "length": 2,
+      "sha256": "96a296d224f285c67bee93c30f8a309157f0daa35dc5b87e410b78630a09cfc7"
+    },
+    {
+      "index": 12,
+      "source_bank": 390,
+      "source_ptr": 24790,
+      "record_count": 26,
+      "asset_offset": 4,
+      "length": 132,
+      "sha256": "71258ebfe96ad053fbbfe9bcbf0963a282b4365f927d60e3490f758d4cb325df"
+    },
+    {
+      "index": 16,
+      "source_bank": 390,
+      "source_ptr": 25628,
+      "record_count": 61,
+      "asset_offset": 136,
+      "length": 307,
+      "sha256": "047bdb47fd8e0dbb4045b797e9a98cc64a7fc5741c5c47ca1d5b23771d4af58e"
+    },
+    {
+      "index": 21,
+      "source_bank": 390,
+      "source_ptr": 27328,
+      "record_count": 62,
+      "asset_offset": 443,
+      "length": 312,
+      "sha256": "a00ca1bc3ac8747f2429b458442ae068887ce28472951d1621d913c6321c245b"
+    },
+    {
+      "index": 25,
+      "source_bank": 390,
+      "source_ptr": 29046,
+      "record_count": 121,
+      "asset_offset": 755,
+      "length": 607,
+      "sha256": "d2a7ede1124909a6a282eadf4701e79ec834ff46e30b665827d67bb66a157cb8"
+    },
+    {
+      "index": 31,
+      "source_bank": 390,
+      "source_ptr": 32718,
+      "record_count": 136,
+      "asset_offset": 1362,
+      "length": 682,
+      "sha256": "142b42c4b74ac1205eea6c56076fe789b50c39972d8f4adbca7edb59e8d1c6bd"
+    },
+    {
+      "index": 36,
+      "source_bank": 391,
+      "source_ptr": 28161,
+      "record_count": 158,
+      "asset_offset": 2044,
+      "length": 792,
+      "sha256": "cfea882cd49a815b616f487d10204e8018b9763fe3d3db4698b82acded01cb6e"
+    },
+    {
+      "index": 42,
+      "source_bank": 392,
+      "source_ptr": 25001,
+      "record_count": 182,
+      "asset_offset": 2836,
+      "length": 912,
+      "sha256": "37251887b987652f7eb0076f1e459e2d4fd5434fc925577cf09f2ebad9ec1435"
+    },
+    {
+      "index": 48,
+      "source_bank": 392,
+      "source_ptr": 30183,
+      "record_count": 181,
+      "asset_offset": 3748,
+      "length": 907,
+      "sha256": "4e6dab27aded7fedbd51fc0980245c99f5f00c14b3334cc3457fbf8390ee465a"
+    },
+    {
+      "index": 54,
+      "source_bank": 393,
+      "source_ptr": 29568,
+      "record_count": 472,
+      "asset_offset": 4655,
+      "length": 2362,
+      "sha256": "7aa29c317d0060dc96bd1fe5e9067fa31fdbf98e7df138fe2262e8b7d509e089"
+    },
+    {
+      "index": 64,
+      "source_bank": 396,
+      "source_ptr": 29777,
+      "record_count": 500,
+      "asset_offset": 7017,
+      "length": 2502,
+      "sha256": "aa720853b256e5cbcaa18f1f5b1c3deeba5962a9c4d6a671d1b87eec8481663f"
+    },
+    {
+      "index": 74,
+      "source_bank": 399,
+      "source_ptr": 24666,
+      "record_count": 319,
+      "asset_offset": 9519,
+      "length": 1597,
+      "sha256": "befa34130924f4558951dd283af44ca0be966ae56990c99d3754a3f08aaf8ee3"
+    },
+    {
+      "index": 83,
+      "source_bank": 400,
+      "source_ptr": 28657,
+      "record_count": 217,
+      "asset_offset": 11116,
+      "length": 1087,
+      "sha256": "da8c4ce2c841b9dfd2df80a5f912afb819fa56765d175de325140e5273a573bb"
+    },
+    {
+      "index": 89,
+      "source_bank": 401,
+      "source_ptr": 26302,
+      "record_count": 165,
+      "asset_offset": 12203,
+      "length": 827,
+      "sha256": "c9077f9636ed831c56e96f09134b8f0b47a36765297da38fbdccf2c9dddb223e"
+    },
+    {
+      "index": 95,
+      "source_bank": 401,
+      "source_ptr": 30874,
+      "record_count": 124,
+      "asset_offset": 13030,
+      "length": 622,
+      "sha256": "c5bc66850ad6a9444ff312dcf5bd0a50a5970e419cb85c03b4ec969dd01fac9f"
+    },
+    {
+      "index": 101,
+      "source_bank": 402,
+      "source_ptr": 26169,
+      "record_count": 111,
+      "asset_offset": 13652,
+      "length": 557,
+      "sha256": "92cd46d50bca0df77a45661f868c31b1208c85137809ea85e3debc5da4cd62cd"
+    },
+    {
+      "index": 106,
+      "source_bank": 402,
+      "source_ptr": 28479,
+      "record_count": 80,
+      "asset_offset": 14209,
+      "length": 402,
+      "sha256": "bac7c0ee1482cff4464fdd469f5d1786366c803cfd2a92f073f47fe38b6513a1"
+    },
+    {
+      "index": 111,
+      "source_bank": 402,
+      "source_ptr": 30334,
+      "record_count": 66,
+      "asset_offset": 14611,
+      "length": 332,
+      "sha256": "a7d172620869271e059ac6083167121764172babec891ce29a95a70c937d9568"
+    },
+    {
+      "index": 115,
+      "source_bank": 402,
+      "source_ptr": 31517,
+      "record_count": 56,
+      "asset_offset": 14943,
+      "length": 282,
+      "sha256": "91b023ab796ccb0f7a51adf143fada163fcd01d34923f577f31b3dd9a2ed550a"
+    },
+    {
+      "index": 120,
+      "source_bank": 403,
+      "source_ptr": 24615,
+      "record_count": 47,
+      "asset_offset": 15225,
+      "length": 237,
+      "sha256": "88e13bfbebbed512349c997d66d64b0ef9411e8cf314e9bebaf9d8b5ac188ef6"
+    },
+    {
+      "index": 124,
+      "source_bank": 403,
+      "source_ptr": 25488,
+      "record_count": 38,
+      "asset_offset": 15462,
+      "length": 192,
+      "sha256": "0af94754b280925b101d342440b888d8f9f92e0fbe5f61c2ff47ecf68ad103a5"
+    },
+    {
+      "index": 129,
+      "source_bank": 403,
+      "source_ptr": 26058,
+      "record_count": 15,
+      "asset_offset": 15654,
+      "length": 77,
+      "sha256": "449c365a56981f03baa1c892c98c99a07a0a3ceb18e27dc6b59402e15c013e23"
+    },
+    {
+      "index": 133,
+      "source_bank": 403,
+      "source_ptr": 29771,
+      "record_count": 568,
+      "asset_offset": 15731,
+      "length": 2842,
+      "sha256": "7658ec1d5ef3df62030d4015d6c66c7c60fe5914f82152582d25a4bb874a0d65"
+    },
+    {
+      "index": 142,
+      "source_bank": 406,
+      "source_ptr": 28018,
+      "record_count": 378,
+      "asset_offset": 18573,
+      "length": 1892,
+      "sha256": "e6d3896d09be58d3ad8a9ae6df3ac30b2312bbfb7c880cc0738e2e2750547334"
+    },
+    {
+      "index": 150,
+      "source_bank": 407,
+      "source_ptr": 30912,
+      "record_count": 191,
+      "asset_offset": 20465,
+      "length": 957,
+      "sha256": "67991b34f6b2d872071e05e6ac7eb4c31c3d76dfc727f950ab5c4346bf018c4f"
+    },
+    {
+      "index": 155,
+      "source_bank": 408,
+      "source_ptr": 27220,
+      "record_count": 150,
+      "asset_offset": 21422,
+      "length": 752,
+      "sha256": "670dc4f4a367633622524b88e4c3271b04cb528786bfbf28581f523fb60f80f3"
+    },
+    {
+      "index": 161,
+      "source_bank": 408,
+      "source_ptr": 31607,
+      "record_count": 126,
+      "asset_offset": 22174,
+      "length": 632,
+      "sha256": "8f5bfd4dbe563e733f3d736b69162734d246138c970e5b15aa5cdbcea251b59e"
+    },
+    {
+      "index": 166,
+      "source_bank": 409,
+      "source_ptr": 26540,
+      "record_count": 128,
+      "asset_offset": 22806,
+      "length": 642,
+      "sha256": "c02e31597f4505ed36fe2159375498481ab10ad91bb74db333a157c1e0ebd608"
+    },
+    {
+      "index": 171,
+      "source_bank": 409,
+      "source_ptr": 29415,
+      "record_count": 101,
+      "asset_offset": 23448,
+      "length": 507,
+      "sha256": "e0c630bb51df1d926d95129d6fa1b877328f34631cbd70fbb8833dc6500b1b08"
+    },
+    {
+      "index": 176,
+      "source_bank": 409,
+      "source_ptr": 31825,
+      "record_count": 92,
+      "asset_offset": 23955,
+      "length": 462,
+      "sha256": "449b65ac55b90f543f0a18bedda5dd746cf82785a6b098da9b321955d555b04d"
+    },
+    {
+      "index": 181,
+      "source_bank": 410,
+      "source_ptr": 25628,
+      "record_count": 72,
+      "asset_offset": 24417,
+      "length": 362,
+      "sha256": "edbee02cfb72849dc5b9f9af6dcbad363bd0dd09a1ee38435c5d765711f2d56f"
+    },
+    {
+      "index": 185,
+      "source_bank": 410,
+      "source_ptr": 27206,
+      "record_count": 67,
+      "asset_offset": 24779,
+      "length": 337,
+      "sha256": "e13605b0b22155e7befd587d557a4d98a21acbd809d86b8a075b64075a3264d9"
+    },
+    {
+      "index": 190,
+      "source_bank": 410,
+      "source_ptr": 28881,
+      "record_count": 60,
+      "asset_offset": 25116,
+      "length": 302,
+      "sha256": "872443004534704f1307650f981167c1b7697321e15f19aff25a6e0ccc917ae8"
+    },
+    {
+      "index": 194,
+      "source_bank": 410,
+      "source_ptr": 30034,
+      "record_count": 57,
+      "asset_offset": 25418,
+      "length": 287,
+      "sha256": "0327dabdf266bd8e63512329c37bf4fc992dc4c7e7244900f80fad74e21e5f3f"
+    },
+    {
+      "index": 199,
+      "source_bank": 410,
+      "source_ptr": 31304,
+      "record_count": 43,
+      "asset_offset": 25705,
+      "length": 217,
+      "sha256": "329c6e7a97345dc2736b71d4a5a379fcb952c12ed9c7cdd272a41a3aed3b2fe7"
+    },
+    {
+      "index": 203,
+      "source_bank": 410,
+      "source_ptr": 32192,
+      "record_count": 43,
+      "asset_offset": 25922,
+      "length": 217,
+      "sha256": "5de96e4347cc00a696f6a9d4bd8c1af34dab693d9146bed97531300d7e68f567"
+    },
+    {
+      "index": 208,
+      "source_bank": 411,
+      "source_ptr": 25065,
+      "record_count": 40,
+      "asset_offset": 26139,
+      "length": 202,
+      "sha256": "5a4e1ca2c52692d248a06d937f8049d475f2c7a3a808b1a405d2807421c7ac26"
+    },
+    {
+      "index": 212,
+      "source_bank": 411,
+      "source_ptr": 25813,
+      "record_count": 39,
+      "asset_offset": 26341,
+      "length": 197,
+      "sha256": "6cfe2e468b708496634e7aba4d69911c4441f13e9e8fdd1d8765b77f7199e1aa"
+    },
+    {
+      "index": 217,
+      "source_bank": 411,
+      "source_ptr": 26723,
+      "record_count": 33,
+      "asset_offset": 26538,
+      "length": 167,
+      "sha256": "808b348a57cf24a3b61ae2891fcb7300206d4fb4af10d2d20c854399f108b47d"
+    },
+    {
+      "index": 221,
+      "source_bank": 411,
+      "source_ptr": 27366,
+      "record_count": 34,
+      "asset_offset": 26705,
+      "length": 172,
+      "sha256": "3daf71255b890ad4f2dd3f7ad71337720820afd7b7ad41425d47f7138a9c9243"
+    },
+    {
+      "index": 225,
+      "source_bank": 411,
+      "source_ptr": 28069,
+      "record_count": 34,
+      "asset_offset": 26877,
+      "length": 172,
+      "sha256": "6a62851971e453c47555aa494997b8d843f609776a420a8775c4e5ca87dea2d6"
+    },
+    {
+      "index": 230,
+      "source_bank": 411,
+      "source_ptr": 28884,
+      "record_count": 28,
+      "asset_offset": 27049,
+      "length": 142,
+      "sha256": "9c62edbe8da37116c8d1eb6af0fcf8bf5a2bfe743e5c15af2a57b04365b069fe"
+    },
+    {
+      "index": 234,
+      "source_bank": 411,
+      "source_ptr": 29462,
+      "record_count": 32,
+      "asset_offset": 27191,
+      "length": 162,
+      "sha256": "9af3d955664ab7911a330dd9e88228d3c09f7724e31e8d599282fb7c0fde852c"
+    },
+    {
+      "index": 238,
+      "source_bank": 411,
+      "source_ptr": 30030,
+      "record_count": 26,
+      "asset_offset": 27353,
+      "length": 132,
+      "sha256": "6b193d410039e67ee09d7b2816267572bfd3157d9a1b8589f36cab6b19219ea5"
+    },
+    {
+      "index": 242,
+      "source_bank": 411,
+      "source_ptr": 30543,
+      "record_count": 23,
+      "asset_offset": 27485,
+      "length": 117,
+      "sha256": "2d1d9cb0e95f715527875c047299a21d4627c7a4452423ddfc8c0266953847e8"
+    },
+    {
+      "index": 246,
+      "source_bank": 411,
+      "source_ptr": 30996,
+      "record_count": 21,
+      "asset_offset": 27602,
+      "length": 107,
+      "sha256": "755d8a339f1fcfba2b76dd6bf2f502d92aa313dddd1abfbdfc489e0f1f93895c"
+    },
+    {
+      "index": 250,
+      "source_bank": 411,
+      "source_ptr": 31424,
+      "record_count": 24,
+      "asset_offset": 27709,
+      "length": 122,
+      "sha256": "b0163d65defab5fd137592ba38946625b176a1a2eb310fd2eea9227717677504"
+    },
+    {
+      "index": 254,
+      "source_bank": 411,
+      "source_ptr": 31852,
+      "record_count": 18,
+      "asset_offset": 27831,
+      "length": 92,
+      "sha256": "c4b0adc1c7b15dad9f7f658c1c8286f1aaa523ba7f52612a57e7e7f98f06dc98"
+    }
+  ],
+  "compact_layout": {
+    "static_banks": [
+      385,
+      386,
+      387,
+      388
+    ],
+    "palette_bank": 388,
+    "palette_offset": 2560,
+    "table_bank": 388,
+    "table_offset": 2592,
+    "payload_banks": [
+      390,
+      391,
+      392,
+      393
+    ]
+  },
+  "unused_index_policy": "map each historical unused index to the nearest retained active index so alternate timing cannot jump into retired payload"
+}

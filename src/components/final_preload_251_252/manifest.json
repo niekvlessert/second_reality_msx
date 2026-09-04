@@ -1,0 +1,18 @@
+{
+  "format": "Second Reality semantic legacy/final VDP preload v1",
+  "bank_size": 8192,
+  "placement": {
+    "start_bank": 251,
+    "start_bank_offset": 2682,
+    "absolute_rom_offset": 2058874,
+    "encoded_bytes": 12970,
+    "end_bank": 252,
+    "end_bank_offset_exclusive": 7460
+  },
+  "raw_asset": "assets/final_vdp_27136.bin",
+  "raw_bytes": 27136,
+  "raw_sha256": "20ef248e6631de7cce21dc5ca340e9e5866c43246e9f46be892411806a829385",
+  "encoding": "historical PackBits-like RLE: literal control n-1; repeat 0x80+(n-1),byte; 0xFF terminator; repeat starts at length>=3; repeat max127; literal max128",
+  "encoded_sha256": "2c618194215b456085aa60809c0337211bfb903df3fa4df1a59252eff82cc087",
+  "provenance": "Recovered from the active v0.26 runtime stream consumed by the resident RLE VDP loader. Stored source-side as the decoded logical VDP image; physical ROM bank split is build output only."
+}

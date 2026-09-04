@@ -1,0 +1,67 @@
+{
+  "version": "v0.11",
+  "patches": [
+    {
+      "frame": 3,
+      "bank": 0,
+      "start": 4798,
+      "old": 2,
+      "new": 1,
+      "banks_before": [
+        153,
+        154
+      ],
+      "banks_after": [
+        153
+      ]
+    },
+    {
+      "frame": 6,
+      "bank": 0,
+      "start": 4806,
+      "old": 2,
+      "new": 1,
+      "banks_before": [
+        158,
+        159
+      ],
+      "banks_after": [
+        158
+      ]
+    },
+    {
+      "frame": 16,
+      "bank": 0,
+      "start": 4827,
+      "old": 2,
+      "new": 1,
+      "banks_before": [
+        169,
+        170
+      ],
+      "banks_after": [
+        169
+      ]
+    },
+    {
+      "frame": 18,
+      "bank": 0,
+      "start": 4832,
+      "old": 2,
+      "new": 1,
+      "banks_before": [
+        172,
+        173
+      ],
+      "banks_after": [
+        172
+      ]
+    }
+  ],
+  "retired_banks": [
+    154,
+    159,
+    170,
+    173
+  ]
+}

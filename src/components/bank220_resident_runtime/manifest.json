@@ -1,0 +1,37 @@
+{
+  "format": "Second Reality bank220 resident scene runtime source v1",
+  "bank": 220,
+  "segments": [
+    {
+      "name": "loader_and_resident",
+      "bank_offset": 0,
+      "bank_length": 523,
+      "loader_origin": 24576,
+      "loader_bytes": 32,
+      "ram_origin": 49408,
+      "resident_bytes": 491,
+      "resident_copy_source": 24608,
+      "resident_copy_bytes": 491,
+      "sha256": "9f3a734e7e891728ec224303a7f068f47fd90d32048bcccbcec9876bffc0f4c3"
+    },
+    {
+      "name": "screen8_vscroll_helper_7100",
+      "bank_offset": 4352,
+      "rom_origin": 28928,
+      "bytes": 256,
+      "sha256": "2c65e7a94c10700b177f76379acc9ef681ca35633ba77a37b353ee6bdafecd1d"
+    }
+  ],
+  "parameter_table": {
+    "ram_start": 49753,
+    "record_count": 27,
+    "record_bytes": 5,
+    "bytes": 135
+  },
+  "runtime_state": {
+    "ram_start": 49888,
+    "bytes": 11,
+    "initial_fill": 0
+  },
+  "note": "Bank220 $6000 loader/resident is unchanged. $7100..$71FF is the v0.46 V9938 SCREEN8 vertical-scroll tick hook derived from the accepted v0.43 R#23 term; V9958-only R#26/R#27 and v0.44 XOR mutation are absent."
+}

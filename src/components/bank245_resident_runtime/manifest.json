@@ -1,0 +1,26 @@
+{
+  "format": "Second Reality bank245 resident runtime source v1",
+  "bank": 245,
+  "bank_offset": 256,
+  "ram_origin": 49408,
+  "bytes": 1906,
+  "template_sha256": "145b47ee9ffacf4c1fca64a0222ff0f8519021bdc08e5dc0a75c36d0d53711cc",
+  "runtime_note": "v0.67 bank245 resident runtime; fixed C100..C871 layout retained, with NEO-8-safe HIGH=0 handling before inherited bank255 palette/resource selection.",
+  "composed_ranges": [
+    {
+      "ram_start": 50364,
+      "length": 13,
+      "owner": "src/components/runtime_late_sequence delayed-display tail"
+    },
+    {
+      "ram_start": 50695,
+      "length": 5,
+      "owner": "src/components/dots mode15 black init"
+    },
+    {
+      "ram_start": 50975,
+      "length": 46,
+      "owner": "src/components/runtime_phase_aj resident track gate"
+    }
+  ]
+}
