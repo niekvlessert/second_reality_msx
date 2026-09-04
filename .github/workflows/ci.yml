@@ -1,4 +1,4 @@
-name: Deploy WebMSX to GitHub Pages
+name: Build ROMs and deploy WebMSX to GitHub Pages
 
 on:
   push:
@@ -27,6 +27,11 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.x'
+
       - name: Check out pinned WebMSX release
         uses: actions/checkout@v6
         with:
@@ -35,46 +40,21 @@ jobs:
           path: .webmsx
           persist-credentials: false
 
-      - name: Select ROM and build site
+      - name: Build NEO-8 and ASCII-EX8 ROMs
+        run: bash ./build.sh
+
+      - name: Build site
         shell: bash
-        env:
-          CONFIGURED_ROM: ${{ vars.ROM_PATH }}
         run: |
           set -euo pipefail
-
-          rom_path=""
-          if [[ -n "${CONFIGURED_ROM}" && -f "${CONFIGURED_ROM}" ]]; then
-            rom_path="${CONFIGURED_ROM}"
-          elif [[ -f second_reality.rom ]]; then
-            rom_path="second_reality.rom"
-          else
-            mapfile -d '' changed_roms < <(
-              git diff-tree --root --no-commit-id --name-only -r \
-                --diff-filter=AM -z "${GITHUB_SHA}" -- '*.rom' '*.ROM'
-            )
-
-            if [[ ${#changed_roms[@]} -eq 1 ]]; then
-              rom_path="${changed_roms[0]}"
-            else
-              mapfile -d '' tracked_roms < <(git ls-files -z -- '*.rom' '*.ROM')
-              if [[ ${#tracked_roms[@]} -eq 1 ]]; then
-                rom_path="${tracked_roms[0]}"
-              fi
-            fi
-          fi
-
-          if [[ -z "${rom_path}" ]]; then
-            echo "Could not select one ROM." >&2
-            echo "Push exactly one changed ROM, add second_reality.rom, or set the ROM_PATH repository variable." >&2
-            exit 1
-          fi
 
           mkdir -p _site
           cp web/index.html _site/index.html
           cp .webmsx/release/stable/6.0/embedded/wmsx.js _site/wmsx.js
-          cp "${rom_path}" _site/second-reality.rom
+          cp dist/SECOND_REALITY_V9938_v2.99K_NEO8.rom _site/second-reality-neo8.rom
+          cp dist/SECOND_REALITY_V9938_v2.99K_ASCIIEX8_8KB.rom _site/second-reality-asciiex8.rom
           touch _site/.nojekyll
-          printf 'Publishing ROM: %s\n' "${rom_path}"
+          shasum -a 256 _site/*.rom
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5

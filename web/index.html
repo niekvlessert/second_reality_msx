@@ -19,23 +19,41 @@
         display: grid;
         min-height: 100vh;
         place-items: center;
+        gap: 1rem;
+        padding: 1rem;
+        box-sizing: border-box;
       }
 
       #wmsx-screen {
         box-shadow: 0 0 32px #000;
+      }
+
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+      }
+
+      a {
+        color: #9cf;
       }
     </style>
   </head>
   <body>
     <main>
       <div id="wmsx-screen"></div>
+      <nav aria-label="ROM downloads">
+        <a href="second-reality-neo8.rom" download>Download NEO-8 ROM</a>
+        <a href="second-reality-asciiex8.rom" download>Download ASCII-EX8 ROM</a>
+      </nav>
     </main>
 
     <script src="wmsx.js"></script>
     <script>
       WMSX.MACHINE = "MSX2E";
       WMSX.PRESETS = "OPL4,RAM512,NODISK";
-      WMSX.CARTRIDGE1_URL = "second-reality.rom";
+      WMSX.CARTRIDGE1_URL = "second-reality-neo8.rom";
       WMSX.CARTRIDGE1_FORMAT = "Neo8";
       WMSX.SCREEN_FULLSCREEN_MODE = 2;
       WMSX.AUTO_POWER_ON_DELAY = 500;
